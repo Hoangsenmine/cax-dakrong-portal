@@ -34,7 +34,11 @@ function CategoryCard({ categoryKey, articles }: CategoryCardProps) {
 
       <div className="flex flex-1 flex-col p-5">
         {/* Featured top item */}
-        <article className="mb-4 border-b border-[#f3f4f6] pb-4">
+        <article
+          className={
+            rest.length > 0 ? "mb-4 border-b border-[#f3f4f6] pb-4" : ""
+          }
+        >
           <Link
             href={`/tin-tuc/${featured.slug}`}
             className="block aspect-video w-full overflow-hidden rounded-xl bg-[#f3f4f6]"
@@ -73,39 +77,41 @@ function CategoryCard({ categoryKey, articles }: CategoryCardProps) {
           </div>
         </article>
 
-        {/* 3 compact horizontal-row items */}
-        <ul className="divide-y divide-[#f3f4f6]">
-          {rest.slice(0, 3).map((item) => (
-            <li key={item.slug} className="py-3 first:pt-0 last:pb-0">
-              <Link href={`/tin-tuc/${item.slug}`} className="group flex items-start gap-3">
-                <div className="h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-[#e5e7eb] bg-[#f3f4f6]">
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    width={192}
-                    height={128}
-                    className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
-                </div>
-                <div className="min-w-0 flex-1">
-                  <h4 className="line-clamp-2 text-[14px] font-semibold leading-snug text-[#1f2937] transition group-hover:text-[#991b1b]">
-                    {item.title}
-                  </h4>
-                  <div className="mt-1.5 flex items-center gap-3 text-[11.5px] text-[#6b7280]">
-                    <span className="inline-flex items-center gap-1">
-                      <Clock className="h-3 w-3 text-[#dc2626]" />
-                      {item.date}
-                    </span>
-                    <span className="inline-flex items-center gap-1">
-                      <Eye className="h-3 w-3 text-[#16a34a]" />
-                      {item.views}
-                    </span>
+        {/* Compact horizontal-row items (only rendered when there are extra articles) */}
+        {rest.length > 0 && (
+          <ul className="divide-y divide-[#f3f4f6]">
+            {rest.slice(0, 3).map((item) => (
+              <li key={item.slug} className="py-3 first:pt-0 last:pb-0">
+                <Link href={`/tin-tuc/${item.slug}`} className="group flex items-start gap-3">
+                  <div className="h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-[#e5e7eb] bg-[#f3f4f6]">
+                    <Image
+                      src={item.image}
+                      alt={item.title}
+                      width={192}
+                      height={128}
+                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                    />
                   </div>
-                </div>
-              </Link>
-            </li>
-          ))}
-        </ul>
+                  <div className="min-w-0 flex-1">
+                    <h4 className="line-clamp-2 text-[14px] font-semibold leading-snug text-[#1f2937] transition group-hover:text-[#991b1b]">
+                      {item.title}
+                    </h4>
+                    <div className="mt-1.5 flex items-center gap-3 text-[11.5px] text-[#6b7280]">
+                      <span className="inline-flex items-center gap-1">
+                        <Clock className="h-3 w-3 text-[#dc2626]" />
+                        {item.date}
+                      </span>
+                      <span className="inline-flex items-center gap-1">
+                        <Eye className="h-3 w-3 text-[#16a34a]" />
+                        {item.views}
+                      </span>
+                    </div>
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   );
