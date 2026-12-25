@@ -49,71 +49,70 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   {
     slug: "cong-an-xa-darkong-trien-khai-chuong-trinh-cong-tac-nam-2026",
     title:
-      "Công an xã Darkong tổ chức Hội nghị triển khai chương trình công tác năm 2026 và phong trào thi đua 'Vì an ninh Tổ quốc'",
+      "Công an xã Đakrông kích hoạt 1.825 tài khoản an sinh xã hội trên ứng dụng VNeID",
     excerpt:
-      "Tại hội nghị tổng kết, Công an xã Darkong đã đánh giá kết quả nổi bật trong công tác giữ gìn an ninh trật tự cơ sở, chuyển đổi số phục vụ nhân dân và đề ra nhiệm vụ trọng tâm năm 2026.",
+      "Từ ngày 13/12 đến 23/12/2026, Công an xã Đakrông đã huy động 220 lượt cán bộ, chiến sĩ xuống trực tiếp 11 thôn hỗ trợ người cao tuổi và đối tượng chính sách kích hoạt 1.825 tài khoản an sinh xã hội trên VNeID.",
     content: [
-      "Sáng ngày 23/12/2026, Công an xã Darkong, Công an tỉnh Quảng Trị đã long trọng tổ chức Hội nghị tổng kết công tác Công an năm 2026 và triển khai chương trình công tác năm tiếp theo.",
-      "Trong năm qua, lực lượng Công an xã đã chủ động nắm chắc tình hình địa bàn, kịp thời tham mưu Đảng ủy, UBND xã giải quyết ổn định các vụ việc phát sinh ngay từ cơ sở, không để hình thành điểm nóng về an ninh trật tự.",
-      "Công tác cải cách thủ tục hành chính và triển khai Đề án 06/CP tiếp tục đạt kết quả tích cực; 100% cán bộ, chiến sĩ thường trực hỗ trợ người dân kích hoạt định danh điện tử VNeID và nộp hồ sơ trực tuyến.",
-      "Phát biểu chỉ đạo tại hội nghị, lãnh đạo đơn vị nhấn mạnh nhiệm vụ trọng tâm thời gian tới là tăng cường tuần tra khép kín địa bàn, đẩy mạnh phòng chống tội phạm công nghệ cao và xây dựng hình ảnh người chiến sĩ Công an nhân dân gần dân, sát dân.",
+      "Thực hiện Đề án 06 của Chính phủ về phát triển ứng dụng dữ liệu dân cư, định danh và xác thực điện tử, từ ngày 13/12 đến 23/12/2026, Công an xã Đakrông (tỉnh Quảng Trị) đã đồng loạt ra quân tại 11/11 thôn trên địa bàn.",
+      "Với phương châm 'Đi từng ngõ, gõ từng nhà, rà từng người', 220 lượt cán bộ, chiến sĩ đã trực tiếp đến tận hộ gia đình hướng dẫn người lớn tuổi, đối tượng bảo trợ xã hội và bà con vùng khó khăn kích hoạt thành công 1.825 tài khoản an sinh xã hội trên ứng dụng VNeID.",
+      "Hoạt động giúp bà con tiếp cận thuận tiện, minh bạch các chính sách chi trả an sinh xã hội không dùng tiền mặt, góp phần thúc đẩy chuyển đổi số thiết thực tại cơ sở.",
     ],
     category: "ACTIVITIES",
     date: "24/12/2026",
-    views: 342,
-    author: "Ban Biên tập",
-    image: "/images/news-1.svg",
+    views: 542,
+    author: "Công an xã Đakrông",
+    image: "/images/real/vneid-1.jpg",
     featured: true,
   },
   {
     slug: "tuyen-truyen-atgt-va-huong-dan-vneid-tai-cac-thon-ban",
     title:
-      "Công an xã Darkong tuyên truyền an toàn giao thông, hướng dẫn sử dụng VNeID tại các thôn, bản trên địa bàn",
+      "Công an xã Đakrông tổ chức Hội nghị tổng kết công tác Công an năm 2026, triển khai nhiệm vụ năm 2027",
     excerpt:
-      "Tổ Cảnh sát khu vực phối hợp Đoàn Thanh niên xã tổ chức buổi tuyên truyền lưu động kết hợp hướng dẫn trực tiếp người dân tích hợp giấy tờ trên ứng dụng VNeID.",
+      "Hội nghị có sự tham dự, chỉ đạo của Đại tá Nguyễn Viết Ánh (Phó Giám đốc Công an tỉnh Quảng Trị), Bí thư Đảng ủy, Chủ tịch HĐND xã Hồ Văn Dương và Chủ tịch UBND xã Lê Hoài Phong.",
     content: [
-      "Nhằm nâng cao ý thức chấp hành pháp luật khi tham gia giao thông và thúc đẩy chuyển đổi số ở cơ sở, Công an xã Darkong đã tổ chức đợt tuyên truyền trực tiếp tại nhà văn hóa các thôn, bản.",
-      "Tại buổi tuyên truyền, cán bộ Công an xã đã phổ biến những điểm mới của Luật Trật tự, an toàn giao thông đường bộ và kỹ năng phòng tránh tai nạn trên các tuyến đường liên xã.",
-      "Song song đó, tổ công tác trực tiếp hướng dẫn bà con kích hoạt tài khoản định danh mức 2, tích hợp giấy phép lái xe, bảo hiểm y tế và tra cứu thủ tục hành chính trên điện thoại thông minh.",
+      "Ngày 17/12/2026, Công an xã Đakrông long trọng tổ chức Hội nghị tổng kết công tác Công an năm 2026 và triển khai chương trình công tác năm 2027.",
+      "Tại hội nghị, đơn vị đã đánh giá toàn diện kết quả giữ vững an ninh trật tự địa bàn, cải cách thủ tục hành chính, triển khai Đề án 06 và lắng nghe các tham luận tâm huyết từ các tổ công tác.",
+      "Phát biểu chỉ đạo, lãnh đạo Công an tỉnh và cấp ủy, chính quyền xã ghi nhận nỗ lực bám sát cơ sở của tập thể Công an xã Đakrông và giao nhiệm vụ trọng tâm nâng cao hiệu quả phòng chống tội phạm trong năm 2027.",
     ],
     category: "ACTIVITIES",
-    date: "22/12/2026",
-    views: 215,
-    author: "Tổ CSKV",
-    image: "/images/news-2.svg",
+    date: "17/12/2026",
+    views: 386,
+    author: "Công an xã Đakrông",
+    image: "/images/real/hoi-nghi-1.jpg",
   },
   {
     slug: "ra-quan-dot-cao-diem-tan-cong-tran-ap-toi-pham-dip-cuoi-nam",
     title:
-      "Ra quân đợt cao điểm tấn công, trấn áp tội phạm bảo đảm an ninh trật tự dịp lễ cuối năm",
+      "UBND xã Đakrông tổ chức Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026, khen thưởng nhiều tập thể và cá nhân",
     excerpt:
-      "100% quân số Công an xã Darkong đồng loạt ra quân tuần tra kiểm soát, siết chặt quản lý cư trú, ngành nghề kinh doanh có điều kiện và phòng ngừa vi phạm về pháo.",
+      "Hội nghị đánh giá cao kết quả phối hợp giữa Công an xã và lực lượng quân sự, biên phòng trong giữ gìn an ninh chính trị, trật tự an toàn xã hội; trao giấy khen cho 5 tập thể và 10 cá nhân xuất sắc.",
     content: [
-      "Thực hiện kế hoạch của Công an tỉnh Quảng Trị, Công an xã Darkong chính thức phát động đợt cao điểm bảo đảm ANTT trên toàn địa bàn xã.",
-      "Các tổ công tác tập trung kiểm tra nhân khẩu tạm trú, phòng chống trộm cắp tài sản, cờ bạc, ma túy và ngăn chặn hành vi tàng trữ, sử dụng pháo nổ trái phép.",
-      "Người dân được khuyến khích cung cấp thông tin tố giác tội phạm kịp thời qua Hộp thư ANTT trực tuyến hoặc đường dây nóng trực ban 24/7.",
+      "Ngày 10/12/2026, UBND xã Đakrông tổ chức Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026 và triển khai nhiệm vụ năm 2027 dưới sự chủ trì của Thường trực Đảng ủy và Chủ tịch UBND xã.",
+      "Đại diện Ban Chỉ huy Công an xã đã trình bày báo cáo kết quả nổi bật trong năm qua, nhấn mạnh công tác tuần tra khép kín địa bàn, phòng ngừa tội phạm và bảo vệ an toàn các sự kiện chính trị trọng đại.",
+      "Tại hội nghị, lãnh đạo xã đã trao Giấy khen biểu dương 5 tập thể và 10 cá nhân có thành tích xuất sắc trong phong trào bảo vệ an ninh Tổ quốc.",
     ],
     category: "ACTIVITIES",
-    date: "19/12/2026",
-    views: 189,
-    author: "Tổ PCTP",
-    image: "/images/news-1.svg",
+    date: "10/12/2026",
+    views: 318,
+    author: "Ban Biên tập",
+    image: "/images/real/khen-thuong.jpg",
   },
   {
     slug: "kiem-tra-an-toan-phong-chay-chua-chay-khu-dan-cu",
     title:
-      "Kiểm tra, hướng dẫn an toàn phòng cháy chữa cháy tại các hộ kinh doanh và khu dân cư",
+      "Công an xã Đakrông phối hợp bảo đảm an ninh, an toàn tuyệt đối đoàn công tác của Phó Thủ tướng Chính phủ",
     excerpt:
-      "Đơn vị tổ chức rà soát hệ thống điện, lối thoát nạn và thực hành sử dụng bình chữa cháy xách tay cho các hộ kinh doanh trên địa bàn xã.",
+      "100% quân số Công an xã phối hợp cùng lực lượng Quân sự xã và Đồn Biên phòng Ba Nang triển khai phương án bảo vệ an toàn tại Trường Phổ thông nội trú TH&THCS Đakrông.",
     content: [
-      "Công an xã Darkong vừa hoàn thành đợt kiểm tra chuyên đề về an toàn phòng cháy, chữa cháy tại các cơ sở kinh doanh tạp hóa, nhà nghỉ và điểm tập trung đông người.",
-      "Bên cạnh việc nhắc nhở khắc phục nguy cơ chập cháy điện, cán bộ phụ trách còn hướng dẫn người dân quy trình xử lý sự cố ban đầu và số điện thoại báo cháy khẩn cấp 114.",
+      "Ngày 21/10/2026, Công an xã Đakrông đã huy động tối đa lực lượng phối hợp chặt chẽ với Ban Chỉ huy Quân sự xã và Đồn Biên phòng Ba Nang bảo đảm an ninh, trật tự, an toàn giao thông phục vụ đoàn công tác của Phó Thủ tướng Chính phủ Lê Tiến Châu.",
+      "Các chốt tuần tra, phân luồng được triển khai nghiêm túc từ sớm, bảo đảm buổi làm việc diễn ra an toàn, trang trọng và thuận lợi.",
     ],
     category: "ACTIVITIES",
-    date: "16/12/2026",
-    views: 154,
+    date: "21/10/2026",
+    views: 294,
     author: "Tổ Tổng hợp",
-    image: "/images/news-2.svg",
+    image: "/images/real/bao-ve-antt.jpg",
   },
 
   // SECURITY (4)
@@ -124,7 +123,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "Thời gian gần đây xuất hiện nhiều đối tượng giả mạo doanh nghiệp, mời gọi làm nhiệm vụ trực tuyến tại nhà để chiếm đoạt tiền của người dân.",
     content: [
-      "Công an xã Darkong cảnh báo người dân, đặc biệt là học sinh, sinh viên và lao động tự do cần nâng cao cảnh giác trước các lời mời gọi làm việc nhẹ lương cao trên mạng xã hội.",
+      "Công an xã Đakrông cảnh báo người dân, đặc biệt là học sinh, sinh viên và lao động tự do cần nâng cao cảnh giác trước các lời mời gọi làm việc nhẹ lương cao trên mạng xã hội.",
       "Thủ đoạn phổ biến là các đối tượng cho nạn nhân hưởng hoa hồng nhỏ ở những nhiệm vụ đầu, sau đó yêu cầu chuyển khoản số tiền lớn để mở khóa nhiệm vụ rồi khóa tài khoản, cắt liên lạc.",
       "Khi phát hiện dấu hiệu nghi vấn hoặc đã chuyển tiền, người dân tuyệt đối không tiếp tục chuyển thêm để 'chuộc tiền' và báo ngay cho Công an xã để được hướng dẫn xử lý.",
     ],
@@ -132,7 +131,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "23/12/2026",
     views: 498,
     author: "Tổ PCTP",
-    image: "/images/news-5.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
   {
     slug: "tang-cuong-tuan-tra-dem-phong-chong-trom-cap-tai-san",
@@ -141,14 +140,14 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "Lực lượng Công an xã phối hợp Tổ bảo vệ ANTT cơ sở duy trì tuần tra từ 22h đến 4h sáng tại các tuyến đường trọng điểm và khu vực giáp ranh.",
     content: [
-      "Nhằm ngăn chặn tội phạm lợi dụng đêm khuya sơ hở để trộm cắp xe máy, nông sản và tài sản giá trị, Công an xã Darkong đã bố trí các tổ tuần tra lưu động khép kín địa bàn.",
+      "Nhằm ngăn chặn tội phạm lợi dụng đêm khuya sơ hở để trộm cắp xe máy, nông sản và tài sản giá trị, Công an xã Đakrông đã bố trí các tổ tuần tra lưu động khép kín địa bàn.",
       "Người dân được khuyến cáo chủ động gia cố khóa cửa, lắp đặt camera an ninh hướng ra đường giao thông và đưa phương tiện vào nơi an toàn trước khi nghỉ ngơi.",
     ],
     category: "SECURITY",
     date: "20/12/2026",
     views: 276,
     author: "Tổ CSKV",
-    image: "/images/news-2.svg",
+    image: "/images/real/bao-ve-antt.jpg",
   },
   {
     slug: "canh-bao-gia-mao-cong-an-goi-dien-yeu-cau-cap-nhat-vneid",
@@ -165,7 +164,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "17/12/2026",
     views: 412,
     author: "Ban Biên tập",
-    image: "/images/news-5.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
   {
     slug: "tuyen-truyen-phong-chong-tin-dung-den-vay-tien-qua-app",
@@ -181,30 +180,30 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "14/12/2026",
     views: 193,
     author: "Tổ PCTP",
-    image: "/images/news-5.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
 
   // GOOD_DEEDS (4)
   {
     slug: "cong-an-xa-darkong-tham-tang-qua-hoc-sinh-vuot-kho",
     title:
-      "Công an xã Darkong thăm hỏi, trao tặng quà cho các em học sinh có hoàn cảnh khó khăn dịp cuối năm",
+      "Công an xã Đakrông thăm hỏi, trao tặng quà cho các em học sinh có hoàn cảnh khó khăn dịp cuối năm",
     excerpt:
       "Những phần quà ấm áp gồm sách vở, áo ấm và nhu yếu phẩm đã được cán bộ, chiến sĩ trao tận tay các em nhỏ vượt khó học giỏi trên địa bàn xã.",
     content: [
-      "Hưởng ứng phong trào 'Toàn dân đoàn kết, lá lành đùm lá rách', Chi đoàn Công an xã Darkong đã vận động đóng góp và trao tặng 25 suất quà cho các hộ gia đình khó khăn và học sinh vươn lên trong học tập.",
+      "Hưởng ứng phong trào 'Toàn dân đoàn kết, lá lành đùm lá rách', Chi đoàn Công an xã Đakrông đã vận động đóng góp và trao tặng 25 suất quà cho các hộ gia đình khó khăn và học sinh vươn lên trong học tập.",
       "Hoạt động ý nghĩa này không chỉ góp phần chia sẻ khó khăn cùng bà con mà còn thắt chặt thêm tình cảm gắn bó giữa lực lượng Công an cơ sở với nhân dân.",
     ],
     category: "GOOD_DEEDS",
     date: "21/12/2026",
     views: 268,
     author: "Chi đoàn CAX",
-    image: "/images/news-3.svg",
+    image: "/images/real/vneid-2.jpg",
   },
   {
     slug: "nhat-duoc-vi-tien-va-giay-to-tuy-than-tra-lai-nguoi-danh-roi",
     title:
-      "Cán bộ Công an xã Darkong nhanh chóng xác minh, trao trả tài sản và giấy tờ cho người dân đánh rơi",
+      "Cán bộ Công an xã Đakrông nhanh chóng xác minh, trao trả tài sản và giấy tờ cho người dân đánh rơi",
     excerpt:
       "Chỉ sau 2 giờ tiếp nhận chiếc ví do người dân nhặt được, tổ trực ban đã liên hệ và bàn giao đầy đủ tài sản cho chủ sở hữu.",
     content: [
@@ -215,7 +214,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "18/12/2026",
     views: 229,
     author: "Tổ Tổng hợp",
-    image: "/images/news-3.svg",
+    image: "/images/real/vneid-2.jpg",
   },
   {
     slug: "ho-tro-lam-can-cuoc-tai-nha-cho-nguoi-cao-tuoi",
@@ -231,7 +230,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "13/12/2026",
     views: 311,
     author: "Tổ CSKV",
-    image: "/images/news-3.svg",
+    image: "/images/real/vneid-2.jpg",
   },
   {
     slug: "mo-hinh-khu-dan-cu-tu-quan-an-ninh-trat-tu-hieu-qua",
@@ -247,7 +246,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "09/12/2026",
     views: 174,
     author: "Ban Biên tập",
-    image: "/images/news-3.svg",
+    image: "/images/real/vneid-2.jpg",
   },
 
   // LEGAL (4)
@@ -266,7 +265,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "22/12/2026",
     views: 387,
     author: "Tổ CSKV",
-    image: "/images/news-4.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
   {
     slug: "diem-moi-luat-can-cuoc-va-loi-ich-tich-hop-vneid",
@@ -282,7 +281,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "18/12/2026",
     views: 256,
     author: "Tổ Tổng hợp",
-    image: "/images/news-4.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
   {
     slug: "quy-dinh-moi-ve-dang-ky-tam-tru-tam-vang-truc-tuyen",
@@ -298,7 +297,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "14/12/2026",
     views: 218,
     author: "Tổ CSKV",
-    image: "/images/news-4.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
   {
     slug: "tuyen-truyen-luat-an-ninh-mang-va-bao-ve-du-lieu-ca-nhan",
@@ -314,7 +313,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "10/12/2026",
     views: 195,
     author: "Ban Biên tập",
-    image: "/images/news-4.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
 
   // GENERAL (4)
@@ -325,19 +324,19 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "UBND và Công an xã khuyến cáo bà con kiểm tra hệ thống dây dẫn điện, hạn chế đi qua ngầm tràn khi nước dâng cao.",
     content: [
-      "Trong điều kiện thời tiết diễn biến phức tạp, Công an xã Darkong phối hợp lực lượng tại chỗ thường trực ứng phó thiên tai, sẵn sàng hỗ trợ người dân di dời khi cần thiết.",
+      "Trong điều kiện thời tiết diễn biến phức tạp, Công an xã Đakrông phối hợp lực lượng tại chỗ thường trực ứng phó thiên tai, sẵn sàng hỗ trợ người dân di dời khi cần thiết.",
       "Bà con cần theo dõi bản tin dự báo thời tiết thường xuyên và không vớt củi, đánh cá tại sông suối khi có lũ lớn.",
     ],
     category: "GENERAL",
     date: "21/12/2026",
     views: 162,
     author: "Ban Biên tập",
-    image: "/images/news-6.svg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
   {
     slug: "lich-tiep-cong-dan-giai-quyet-tthc-thang-12",
     title:
-      "Thông báo lịch tiếp công dân và giải quyết thủ tục hành chính tại trụ sở Công an xã Darkong",
+      "Thông báo lịch tiếp công dân và giải quyết thủ tục hành chính tại trụ sở Công an xã Đakrông",
     excerpt:
       "Đơn vị duy trì tiếp nhận hồ sơ hành chính từ thứ Hai đến thứ Sáu và trực ban chiến đấu 24/7 tất cả các ngày trong tuần.",
     content: [
@@ -348,7 +347,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "15/12/2026",
     views: 204,
     author: "Tổ Tổng hợp",
-    image: "/images/news-1.svg",
+    image: "/images/real/vneid-3.jpg",
   },
   {
     slug: "phat-dong-tham-gia-cuoc-thi-tim-hieu-phap-luat-truc-tuyen",
@@ -363,7 +362,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "11/12/2026",
     views: 147,
     author: "Ban Biên tập",
-    image: "/images/news-4.svg",
+    image: "/images/real/tuyen-truyen-atgt.jpg",
   },
   {
     slug: "dam-bao-ve-sinh-moi-truong-an-toan-thuc-pham-cuoi-nam",
@@ -378,7 +377,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "07/12/2026",
     views: 121,
     author: "Tổ Tổng hợp",
-    image: "/images/news-6.svg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
 
   // LOCAL (4)
@@ -389,19 +388,19 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     excerpt:
       "Sự đồng thuận của người dân các thôn, bản cùng tinh thần bám sát cơ sở của lực lượng Công an xã là nền tảng giữ vững bình yên địa bàn.",
     content: [
-      "Trong năm 2026, tình hình an ninh chính trị và trật tự an toàn xã hội tại xã Darkong tiếp tục được giữ vững ổn định.",
+      "Trong năm 2026, tình hình an ninh chính trị và trật tự an toàn xã hội tại xã Đakrông tiếp tục được giữ vững ổn định.",
       "Nhiều hộ gia đình đã tích cực lắp đặt đèn chiếu sáng đường quê và tham gia nhóm Zalo ANTT để trao đổi thông tin cảnh giác kịp thời.",
     ],
     category: "LOCAL",
     date: "20/12/2026",
     views: 243,
     author: "UBND - CAX",
-    image: "/images/news-6.svg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
   {
     slug: "ra-mat-nhom-zalo-antt-ket-noi-cong-an-va-nhan-dan",
     title:
-      "Phát huy hiệu quả nhóm Zalo kết nối an ninh trật tự giữa Công an xã Darkong với từng hộ dân",
+      "Phát huy hiệu quả nhóm Zalo kết nối an ninh trật tự giữa Công an xã Đakrông với từng hộ dân",
     excerpt:
       "Thông tin cảnh báo tội phạm, lịch làm thủ tục và thông báo khẩn được truyền tải nhanh chóng đến người dân qua điện thoại.",
     content: [
@@ -411,7 +410,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "16/12/2026",
     views: 185,
     author: "Tổ CSKV",
-    image: "/images/news-6.svg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
   {
     slug: "tuyen-truyen-giao-nop-vu-khi-vat-lieu-no-tai-ban-lang",
@@ -426,7 +425,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "12/12/2026",
     views: 168,
     author: "Tổ PCTP",
-    image: "/images/news-6.svg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
   {
     slug: "to-bao-ve-antt-co-so-tap-huan-nghiep-vu-nam-2026",
@@ -441,7 +440,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "08/12/2026",
     views: 139,
     author: "Ban Biên tập",
-    image: "/images/news-6.svg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
 
   // PROVINCIAL (4)
@@ -459,7 +458,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "23/12/2026",
     views: 289,
     author: "CTV Tỉnh",
-    image: "/images/news-7.svg",
+    image: "/images/real/hoi-nghi-2.jpg",
   },
   {
     slug: "quang-tri-tong-ket-phong-trao-toan-dan-bao-ve-antq-2026",
@@ -474,7 +473,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "19/12/2026",
     views: 196,
     author: "CTV Tỉnh",
-    image: "/images/news-7.svg",
+    image: "/images/real/hoi-nghi-2.jpg",
   },
   {
     slug: "quang-tri-tang-cuong-kiem-soat-nong-do-con-cuoi-nam",
@@ -489,7 +488,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "15/12/2026",
     views: 234,
     author: "CTV Tỉnh",
-    image: "/images/news-7.svg",
+    image: "/images/real/hoi-nghi-2.jpg",
   },
   {
     slug: "tap-huan-ky-nang-pccc-cho-truong-hoc-tren-dia-ban-tinh",
@@ -504,7 +503,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "11/12/2026",
     views: 158,
     author: "CTV Tỉnh",
-    image: "/images/news-7.svg",
+    image: "/images/real/hoi-nghi-2.jpg",
   },
 
   // DOMESTIC (4)
@@ -522,7 +521,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "24/12/2026",
     views: 421,
     author: "Thông tấn xã",
-    image: "/images/news-8.svg",
+    image: "/images/real/hoi-nghi-3.jpg",
   },
   {
     slug: "hoan-thien-he-sinh-thai-so-phuc-vu-nguoi-dan-tren-vneid",
@@ -537,7 +536,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "20/12/2026",
     views: 318,
     author: "Thông tấn xã",
-    image: "/images/news-8.svg",
+    image: "/images/real/hoi-nghi-3.jpg",
   },
   {
     slug: "khuyen-cao-toan-dan-phong-chong-toi-pham-cong-nghe-cao",
@@ -552,7 +551,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "16/12/2026",
     views: 277,
     author: "Thông tấn xã",
-    image: "/images/news-8.svg",
+    image: "/images/real/hoi-nghi-3.jpg",
   },
   {
     slug: "huong-toi-dai-hoi-thi-dua-yeu-nuoc-toan-quoc-lan-thu-xi",
@@ -567,7 +566,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "12/12/2026",
     views: 205,
     author: "Thông tấn xã",
-    image: "/images/news-8.svg",
+    image: "/images/real/hoi-nghi-3.jpg",
   },
 ];
 

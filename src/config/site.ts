@@ -1,9 +1,10 @@
 /**
  * ============================================================================
- * CẤU HÌNH THÔNG TIN ĐƠN VỊ - CÔNG AN XÃ ĐAKRÔNG (DARKONG)
+ * CẤU HÌNH THÔNG TIN ĐƠN VỊ - CÔNG AN XÃ ĐAKRÔNG, TỈNH QUẢNG TRỊ
  * ----------------------------------------------------------------------------
- * Sau khi triển khai, bạn có thể sửa trực tiếp các thông tin này trong trang
- * quản trị (/admin -> Cấu hình đơn vị) mà không cần sửa code.
+ * Dữ liệu được xác minh từ Fanpage chính thức:
+ * https://www.facebook.com/caxdakrong.quangtri
+ * Sau khi triển khai, bạn có thể sửa trực tiếp tại /admin -> Cấu hình đơn vị.
  * ============================================================================
  */
 
@@ -24,22 +25,18 @@ export const SITE_CONFIG = {
   /** Năm bản quyền */
   copyrightYear: 2026,
 
-  /**
-   * ------------------------------------------------------------------------
-   * THÔNG TIN LIÊN HỆ THỰC TẾ (Có thể cập nhật tại /admin -> Cấu hình đơn vị)
-   * ------------------------------------------------------------------------
-   */
-  hotline: "Đang cập nhật",
-  hotlineLabel: "Trực ban 24/7 (Cập nhật tại /admin)",
-  hotlineTel: "113",
-  email: "caxdakrong.qt@gmail.com",
-  emailPlaceholderNote: "Có thể cập nhật email chính thức tại /admin",
+  /** THÔNG TIN LIÊN HỆ CHÍNH THỨC */
+  hotline: "0233 3755 777",
+  hotlineLabel: "0233 3755 777 (Trực ban 24/7)",
+  hotlineTel: "02333755777",
+  email: "conganxadakrong.caqt@gmail.com",
+  emailPlaceholderNote: "Email chính thức từ Fanpage Công an xã Đakrông",
 
-  /** Địa chỉ trụ sở xác minh tại xã Đakrông, tỉnh Quảng Trị */
+  /** Địa chỉ trụ sở */
   addresses: [
     {
       label: "Cơ sở 1 (Trụ sở chính)",
-      detail: "Km52, Quốc lộ 9, thôn Vùng Kho, xã Đakrông, tỉnh Quảng Trị",
+      detail: "Km52+100, Quốc lộ 9, xã Đakrông, tỉnh Quảng Trị",
       mapUrl: "https://maps.google.com/?q=Km52+QL9+Vung+Kho+Dakrong+Quang+Tri",
     },
     {
@@ -50,8 +47,8 @@ export const SITE_CONFIG = {
   ],
 
   /** Kênh kết nối mạng xã hội */
-  facebookUrl: "https://www.facebook.com/search/top?q=C%C3%B4ng%20an%20x%C3%A3%20%C4%90akr%C3%B4ng",
-  facebookLabel: "Fanpage Công an xã Đakrông",
+  facebookUrl: "https://www.facebook.com/caxdakrong.quangtri",
+  facebookLabel: "Fanpage Công an xã Đakrông, tỉnh Quảng Trị",
   zaloUrl: "https://zalo.me",
   zaloLabel: "Nhóm Zalo ANTT xã Đakrông",
 
