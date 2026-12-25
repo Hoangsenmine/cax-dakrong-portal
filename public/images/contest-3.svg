@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="c3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="60%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#c3)"/>
+  <circle cx="400" cy="175" r="145" fill="#fde047" opacity="0.14"/>
+  <text x="400" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="30" fill="#fde047">PHONG TRÀO TOÀN DÂN</text>
+  <text x="400" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="38" fill="#ffffff">PHÒNG CHÁY CHỮA CHÁY</text>
+  <text x="400" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#a7f3d0">VÀ CỨU NẠN CỨU HỘ NĂM 2026</text>
+  <rect x="260" y="295" width="280" height="58" rx="29" fill="#fde047"/>
+  <text x="400" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="20" fill="#065f46">ĐĂNG KÝ DỰ THI</text>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" opacity="0.16">
+  <g fill="none" stroke="#fde047" stroke-width="2">
+    <!-- Concentric rings -->
+    <circle cx="400" cy="400" r="65" stroke-width="3"/>
+    <circle cx="400" cy="400" r="95" stroke-dasharray="6 6"/>
+    <circle cx="400" cy="400" r="128" stroke-width="2.5"/>
+    <circle cx="400" cy="400" r="175"/>
+    <circle cx="400" cy="400" r="195" stroke-dasharray="10 8"/>
+    <circle cx="400" cy="400" r="245" stroke-width="2.5"/>
+    <circle cx="400" cy="400" r="285" stroke-dasharray="4 10"/>
+    <circle cx="400" cy="400" r="335" stroke-width="2"/>
+    <circle cx="400" cy="400" r="380" stroke-dasharray="12 6"/>
+    <!-- Central 12-ray sun star -->
+    <polygon fill="#fde047" fill-opacity="0.35" stroke="#fde047" stroke-width="1.5"
+      points="400,320 412,366 440,330 432,376 470,358 442,390 480,400 442,410 470,442 432,424 440,470 412,434 400,480 388,434 360,470 368,424 330,442 358,410 320,400 358,390 330,358 368,376 360,330 388,366"/>
+    <!-- Radial spokes -->
+    <line x1="400" y1="20" x2="400" y2="155" stroke-dasharray="5 5"/>
+    <line x1="400" y1="645" x2="400" y2="780" stroke-dasharray="5 5"/>
+    <line x1="20" y1="400" x2="155" y2="400" stroke-dasharray="5 5"/>
+    <line x1="645" y1="400" x2="780" y2="400" stroke-dasharray="5 5"/>
+    <line x1="130" y1="130" x2="225" y2="225" stroke-dasharray="5 5"/>
+    <line x1="575" y1="575" x2="670" y2="670" stroke-dasharray="5 5"/>
+    <line x1="670" y1="130" x2="575" y2="225" stroke-dasharray="5 5"/>
+    <line x1="225" y1="575" x2="130" y2="670" stroke-dasharray="5 5"/>
+  </g>
+</svg>

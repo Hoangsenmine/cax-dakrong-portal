@@ -1,0 +1,22 @@
+================================================================
+HƯỚNG DẪN CHẠY & CẬP NHẬT WEBSITE CÔNG AN XÃ DARKONG
+================================================================
+
+1. CÁCH CHẠY TRÊN MÁY TÍNH (1 CÚ NHẤP ĐÚP):
+   - Nhấp đúp vào file: CHAY-WEB.bat
+   - Trình duyệt sẽ tự động mở địa chỉ: http://localhost:3000
+   - Lưu ý: Giữ nguyên cửa sổ dòng lệnh đen khi đang sử dụng website.
+     Khi muốn tắt server, chỉ cần đóng cửa sổ đó hoặc nhấn Ctrl + C.
+
+2. CÁCH CẬP NHẬT THÔNG TIN ĐƠN VỊ (HOTLINE, EMAIL, ĐỊA CHỈ, LINK):
+   - Mở file: src/config/site.ts và sửa các thông tin cần thiết.
+   - Mở Terminal tại thư mục này và chạy lại:
+       npm run build
+   - Sau đó chạy lại CHAY-WEB.bat để xem thay đổi mới nhất.
+
+3. CÁCH ĐƯA WEBSITE LÊN MẠNG (MIỄN PHÍ - AI CŨNG TRUY CẬP ĐƯỢC):
+   - Đăng ký tài khoản miễn phí tại https://vercel.com (hoặc https://netlify.com).
+   - Đẩy thư mục dự án lên GitHub rồi chọn "Import Project" trên Vercel,
+     hoặc dùng Vercel CLI: npx vercel
+   - Vercel sẽ tự động đóng gói Next.js và cấp đường link HTTPS công khai.
+================================================================

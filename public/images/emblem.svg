@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Biểu trưng Công an xã Darkong">
+  <defs>
+    <radialGradient id="goldBg" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="65%" stop-color="#eab308"/>
+      <stop offset="100%" stop-color="#a16207"/>
+    </radialGradient>
+    <radialGradient id="crimsonCore" cx="50%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="65%" stop-color="#991b1b"/>
+      <stop offset="100%" stop-color="#5c0d0d"/>
+    </radialGradient>
+    <linearGradient id="shieldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#b91c1c"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+    <linearGradient id="ribbonGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7f1d1d"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer gear ring -->
+  <circle cx="100" cy="100" r="95" fill="url(#goldBg)" stroke="#713f12" stroke-width="2.5"/>
+  <circle cx="100" cy="100" r="87" fill="url(#crimsonCore)" stroke="#fef08a" stroke-width="2"/>
+
+  <!-- Subtle laurel leaves left -->
+  <g fill="#facc15" stroke="#713f12" stroke-width="0.6">
+    <ellipse cx="44" cy="126" rx="6" ry="12" transform="rotate(-55 44 126)"/>
+    <ellipse cx="34" cy="108" rx="6" ry="12" transform="rotate(-35 34 108)"/>
+    <ellipse cx="32" cy="88" rx="6" ry="12" transform="rotate(-18 32 88)"/>
+    <ellipse cx="38" cy="68" rx="5.5" ry="11" transform="rotate(8 38 68)"/>
+    <ellipse cx="50" cy="52" rx="5" ry="10" transform="rotate(32 50 52)"/>
+    <ellipse cx="64" cy="40" rx="4.5" ry="9" transform="rotate(52 64 40)"/>
+    <ellipse cx="58" cy="140" rx="5.5" ry="11" transform="rotate(-70 58 140)"/>
+  </g>
+
+  <!-- Subtle laurel leaves right -->
+  <g fill="#facc15" stroke="#713f12" stroke-width="0.6">
+    <ellipse cx="156" cy="126" rx="6" ry="12" transform="rotate(55 156 126)"/>
+    <ellipse cx="166" cy="108" rx="6" ry="12" transform="rotate(35 166 108)"/>
+    <ellipse cx="168" cy="88" rx="6" ry="12" transform="rotate(18 168 88)"/>
+    <ellipse cx="162" cy="68" rx="5.5" ry="11" transform="rotate(-8 162 68)"/>
+    <ellipse cx="150" cy="52" rx="5" ry="10" transform="rotate(-32 150 52)"/>
+    <ellipse cx="136" cy="40" rx="4.5" ry="9" transform="rotate(-52 136 40)"/>
+    <ellipse cx="142" cy="140" rx="5.5" ry="11" transform="rotate(70 142 140)"/>
+  </g>
+
+  <!-- Bottom gear semicircle -->
+  <g fill="#fde047" stroke="#713f12" stroke-width="0.8">
+    <rect x="94" y="150" width="12" height="10" rx="1.5"/>
+    <rect x="78" y="147" width="10" height="9" rx="1.5" transform="rotate(18 83 151)"/>
+    <rect x="112" y="147" width="10" height="9" rx="1.5" transform="rotate(-18 117 151)"/>
+  </g>
+
+  <!-- Central Shield -->
+  <path d="M100 30 L144 46 L140 100 C137 128 119 147 100 156 C81 147 63 128 60 100 L56 46 Z" fill="url(#goldBg)" stroke="#713f12" stroke-width="2"/>
+  <path d="M100 37 L137 51 L134 98 C131 122 116 139 100 147 C84 139 69 122 66 98 L63 51 Z" fill="url(#shieldGrad)" stroke="#fef08a" stroke-width="1.2"/>
+
+  <!-- Crossed swords hint behind star -->
+  <g stroke="#fde047" stroke-width="3" stroke-linecap="round">
+    <line x1="78" y1="118" x2="122" y2="74"/>
+    <line x1="122" y1="118" x2="78" y2="74"/>
+  </g>
+
+  <!-- Five-pointed golden star -->
+  <polygon points="100,48 109,75 137,75 114,91 123,118 100,101 77,118 86,91 63,75 91,75" fill="#fde047" stroke="#78350f" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- Bottom ribbon -->
+  <path d="M36 149 Q100 172 164 149 L158 171 Q100 192 42 171 Z" fill="url(#ribbonGrad)" stroke="#fde047" stroke-width="1.8"/>
+  <text x="100" y="168" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="13.5" fill="#fde047" letter-spacing="1.2">CÔNG AN XÃ</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="55%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g3)"/>
+  <circle cx="160" cy="120" r="180" fill="#34d399" opacity="0.16"/>
+  <circle cx="660" cy="340" r="200" fill="#fde047" opacity="0.1"/>
+  <!-- Heart + hands motif -->
+  <path d="M400 265 C340 220 270 175 270 120 C270 86 298 62 332 62 C360 62 384 78 400 100 C416 78 440 62 468 62 C502 62 530 86 530 120 C530 175 460 220 400 265 Z" fill="#fef2f2" fill-opacity="0.92" stroke="#fde047" stroke-width="4"/>
+  <polygon points="400,126 408,150 434,150 413,165 421,190 400,174 379,190 387,165 366,150 392,150" fill="#dc2626"/>
+  <rect x="140" y="320" width="520" height="62" rx="12" fill="#022c22" fill-opacity="0.6" stroke="#a7f3d0" stroke-width="1.5"/>
+  <text x="400" y="359" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#ecfdf5" letter-spacing="1.2">VÌ NHÂN DÂN PHỤC VỤ • VIỆC TỐT MỖI NGÀY</text>
+</svg>

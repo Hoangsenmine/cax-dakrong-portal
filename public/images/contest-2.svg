@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="c2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="60%" stop-color="#1d4ed8"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#c2)"/>
+  <circle cx="400" cy="170" r="150" fill="#38bdf8" opacity="0.16"/>
+  <text x="400" y="135" text-anchor="middle" font-family="Arial, sans-serif" font-weight="900" font-size="30" fill="#fde047">HƯỞNG ỨNG CHUYỂN ĐỔI SỐ</text>
+  <text x="400" y="190" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="38" fill="#ffffff">AN TOÀN KHÔNG GIAN MẠNG</text>
+  <text x="400" y="238" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="23" fill="#bfdbfe">PHÒNG CHỐNG LỪA ĐẢO TRỰC TUYẾN</text>
+  <rect x="260" y="295" width="280" height="58" rx="29" fill="#fde047"/>
+  <text x="400" y="332" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="20" fill="#1e3a8a">TÌM HIỂU THỂ LỆ</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="g8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#991b1b"/>
+      <stop offset="50%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#g8)"/>
+  <!-- Golden concentric rings -->
+  <circle cx="400" cy="185" r="145" fill="none" stroke="#fde047" stroke-width="2" stroke-opacity="0.28"/>
+  <circle cx="400" cy="185" r="105" fill="none" stroke="#fde047" stroke-width="3" stroke-opacity="0.45"/>
+  <!-- National star -->
+  <polygon points="400,82 426,162 510,162 442,212 468,292 400,242 332,292 358,212 290,162 374,162" fill="#fde047"/>
+  <rect x="140" y="334" width="520" height="58" rx="10" fill="#450a0a" fill-opacity="0.72" stroke="#fde047" stroke-width="1.5"/>
+  <text x="400" y="370" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="22" fill="#fde047" letter-spacing="1.4">TIN TRONG NƯỚC • AN NINH QUỐC GIA</text>
+</svg>
