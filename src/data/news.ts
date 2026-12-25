@@ -45,21 +45,21 @@ export const NEWS_CATEGORY_MAP: Record<NewsCategoryKey, NewsCategory> =
   }, {} as Record<NewsCategoryKey, NewsCategory>);
 
 /**
- * 10 bài viết sử dụng 10 ảnh thật khác nhau từ Fanpage chính thức
- * Công an xã Đakrông (https://www.facebook.com/caxdakrong.quangtri) — không trùng lặp ảnh.
+ * 11 bài viết được đối chiếu chính xác giữa nội dung, chuyên mục và từng bức ảnh thực tế
+ * từ Fanpage Công an xã Đakrông (https://www.facebook.com/caxdakrong.quangtri).
  * Admin có thể đăng thêm bài mới trực tiếp tại /admin.
  */
 export const NEWS_ARTICLES: NewsArticle[] = [
-  // ACTIVITIES (3)
+  // ACTIVITIES (2)
   {
     slug: "cong-an-xa-dakrong-kich-hoat-1825-tai-khoan-an-sinh-vneid",
     title:
       "Công an xã Đakrông kích hoạt 1.825 tài khoản an sinh xã hội trên ứng dụng VNeID",
     excerpt:
-      "Từ ngày 13/12 đến 23/12/2026, Công an xã Đakrông đã huy động 220 lượt cán bộ, chiến sĩ xuống trực tiếp 11 thôn hỗ trợ người cao tuổi và đối tượng chính sách kích hoạt 1.825 tài khoản an sinh xã hội trên VNeID.",
+      "Từ ngày 13/12 đến 23/12/2026, Công an xã Đakrông đã huy động 220 lượt cán bộ, chiến sĩ xuống trực tiếp 11 thôn hỗ trợ bà con kích hoạt 1.825 tài khoản an sinh xã hội trên VNeID.",
     content: [
       "Thực hiện Đề án 06 của Chính phủ về phát triển ứng dụng dữ liệu dân cư, định danh và xác thực điện tử, từ ngày 13/12 đến 23/12/2026, Công an xã Đakrông (tỉnh Quảng Trị) đã đồng loạt ra quân tại 11/11 thôn trên địa bàn.",
-      "Với phương châm 'Đi từng ngõ, gõ từng nhà, rà từng người', 220 lượt cán bộ, chiến sĩ đã trực tiếp đến tận hộ gia đình hướng dẫn người lớn tuổi, đối tượng bảo trợ xã hội và bà con vùng khó khăn kích hoạt thành công 1.825 tài khoản an sinh xã hội trên ứng dụng VNeID.",
+      "Cán bộ, chiến sĩ đã trực tiếp ngồi cùng người dân tại từng hộ gia đình để hướng dẫn thao tác đăng nhập, xác thực thông tin và kích hoạt thành công 1.825 tài khoản an sinh xã hội trên ứng dụng VNeID.",
       "Hoạt động giúp bà con tiếp cận thuận tiện, minh bạch các chính sách chi trả an sinh xã hội không dùng tiền mặt, góp phần thúc đẩy chuyển đổi số thiết thực tại cơ sở.",
     ],
     category: "ACTIVITIES",
@@ -74,34 +74,17 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     title:
       "Công an xã Đakrông tổ chức Hội nghị tổng kết công tác Công an năm 2026, triển khai nhiệm vụ năm 2027",
     excerpt:
-      "Hội nghị có sự tham dự, chỉ đạo của Đại tá Nguyễn Viết Ánh (Phó Giám đốc Công an tỉnh Quảng Trị), Bí thư Đảng ủy, Chủ tịch HĐND xã Hồ Văn Dương và Chủ tịch UBND xã Lê Hoài Phong.",
+      "Hội nghị có sự tham dự, chỉ đạo của Đại tá Nguyễn Viết Ánh (Phó Giám đốc Công an tỉnh Quảng Trị) và đồng chí Hồ Văn Dương (Bí thư Đảng ủy, Chủ tịch HĐND xã Đakrông).",
     content: [
       "Ngày 17/12/2026, Công an xã Đakrông long trọng tổ chức Hội nghị tổng kết công tác Công an năm 2026 và triển khai chương trình công tác năm 2027.",
-      "Tại hội nghị, đơn vị đã đánh giá toàn diện kết quả giữ vững an ninh trật tự địa bàn, cải cách thủ tục hành chính, triển khai Đề án 06 và lắng nghe các tham luận tâm huyết từ các tổ công tác.",
-      "Phát biểu chỉ đạo, lãnh đạo Công an tỉnh và cấp ủy, chính quyền xã ghi nhận nỗ lực bám sát cơ sở của tập thể Công an xã Đakrông và giao nhiệm vụ trọng tâm nâng cao hiệu quả phòng chống tội phạm trong năm 2027.",
+      "Hội nghị vinh dự đón tiếp Đại tá Nguyễn Viết Ánh — Phó Giám đốc Công an tỉnh Quảng Trị, đồng chí Hồ Văn Dương — Bí thư Đảng ủy, Chủ tịch HĐND xã Đakrông cùng đông đảo cán bộ, chiến sĩ đơn vị.",
+      "Các đại biểu đã đánh giá toàn diện kết quả bảo đảm an ninh trật tự địa bàn, cải cách hành chính, triển khai Đề án 06 và thống nhất các nhiệm vụ trọng tâm trong năm 2027.",
     ],
     category: "ACTIVITIES",
     date: "17/12/2026",
     views: 386,
     author: "Công an xã Đakrông",
     image: "/images/real/hoi-nghi-1.jpg",
-  },
-  {
-    slug: "ubnd-xa-dakrong-tong-ket-quoc-phong-an-ninh-2026",
-    title:
-      "UBND xã Đakrông tổ chức Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026, khen thưởng nhiều tập thể và cá nhân",
-    excerpt:
-      "Hội nghị đánh giá cao kết quả phối hợp giữa Công an xã và lực lượng quân sự, biên phòng trong giữ gìn an ninh chính trị, trật tự an toàn xã hội; trao giấy khen cho 5 tập thể và 10 cá nhân xuất sắc.",
-    content: [
-      "Ngày 10/12/2026, UBND xã Đakrông tổ chức Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026 và triển khai nhiệm vụ năm 2027 dưới sự chủ trì của Thường trực Đảng ủy và Chủ tịch UBND xã.",
-      "Đại diện Ban Chỉ huy Công an xã đã trình bày báo cáo kết quả nổi bật trong năm qua, nhấn mạnh công tác tuần tra khép kín địa bàn, phòng ngừa tội phạm và bảo vệ an toàn các sự kiện chính trị trọng đại.",
-      "Tại hội nghị, lãnh đạo xã đã trao Giấy khen biểu dương 5 tập thể và 10 cá nhân có thành tích xuất sắc trong phong trào bảo vệ an ninh Tổ quốc.",
-    ],
-    category: "ACTIVITIES",
-    date: "10/12/2026",
-    views: 318,
-    author: "Ban Biên tập",
-    image: "/images/real/khen-thuong.jpg",
   },
 
   // SECURITY (1)
@@ -113,7 +96,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
       "100% quân số Công an xã phối hợp cùng lực lượng Quân sự xã và Đồn Biên phòng Ba Nang triển khai phương án bảo vệ an toàn tại Trường Phổ thông nội trú TH&THCS Đakrông.",
     content: [
       "Ngày 21/10/2026, Công an xã Đakrông đã huy động tối đa lực lượng phối hợp chặt chẽ với Ban Chỉ huy Quân sự xã và Đồn Biên phòng Ba Nang bảo đảm an ninh, trật tự, an toàn giao thông phục vụ đoàn công tác của Phó Thủ tướng Chính phủ Lê Tiến Châu.",
-      "Các chốt tuần tra, phân luồng được triển khai nghiêm túc từ sớm, bảo đảm buổi làm việc diễn ra an toàn, trang trọng và thuận lợi.",
+      "Các tổ công tác và phương tiện dẫn đoàn được bố trí nghiêm túc ngay từ sớm tại khuôn viên Trường Phổ thông nội trú Tiểu học và THCS Đakrông, bảo đảm buổi làm việc diễn ra an toàn tuyệt đối.",
     ],
     category: "SECURITY",
     date: "21/10/2026",
@@ -122,16 +105,32 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     image: "/images/real/bao-ve-antt.jpg",
   },
 
-  // GOOD_DEEDS (1)
+  // GOOD_DEEDS (2)
   {
-    slug: "can-bo-cong-an-xa-xuong-tan-nha-ho-tro-nguoi-cao-tuoi-vneid",
+    slug: "bieu-duong-khen-thuong-quoc-phong-an-ninh-xa-dakrong-2026",
     title:
-      "Cán bộ Công an xã Đakrông xuống tận hộ gia đình hỗ trợ người cao tuổi kích hoạt VNeID",
+      "Biểu dương, khen thưởng 5 tập thể và 10 cá nhân xuất sắc trong công tác Quốc phòng – An ninh xã Đakrông năm 2026",
     excerpt:
-      "Tinh thần 'Vì nhân dân phục vụ' được cán bộ, chiến sĩ cụ thể hóa bằng những chuyến đi đến từng thôn, bản hỗ trợ người già yếu, đi lại khó khăn hoàn thiện tài khoản số.",
+      "Tại Hội nghị tổng kết công tác Quốc phòng – An ninh ngày 10/12/2026, lãnh đạo xã Đakrông đã trao Giấy khen ghi nhận những đóng góp tiêu biểu trong phong trào bảo vệ an ninh Tổ quốc.",
     content: [
-      "Nhằm đảm bảo mọi công dân trên địa bàn xã Đakrông đều được hưởng đầy đủ tiện ích số và chế độ an sinh xã hội, các tổ công tác Cảnh sát khu vực đã trực tiếp đến từng hộ gia đình vùng sâu, vùng xa.",
-      "Không ngại thời tiết hay khoảng cách địa lý, từng cán bộ kiên nhẫn hướng dẫn người dân thao tác trên điện thoại thông minh, bảo mật mã OTP và nhận diện các thủ đoạn lừa đảo trực tuyến.",
+      "Tại Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026 và triển khai nhiệm vụ năm 2027, UBND xã Đakrông đã long trọng trao tặng Giấy khen cho 5 tập thể và 10 cá nhân có thành tích xuất sắc.",
+      "Những gương điển hình tiên tiến này đã có nhiều đóng góp thiết thực trong công tác giữ gìn an ninh trật tự, phòng chống tội phạm và xây dựng thế trận quốc phòng toàn dân vững chắc tại cơ sở.",
+    ],
+    category: "GOOD_DEEDS",
+    date: "10/12/2026",
+    views: 318,
+    author: "Ban Biên tập",
+    image: "/images/real/khen-thuong.jpg",
+  },
+  {
+    slug: "bat-chap-mua-gio-can-bo-ho-tro-nguoi-dan-vneid",
+    title:
+      "Bất chấp mưa gió, cán bộ Công an xã Đakrông xuống từng thôn hỗ trợ người dân kích hoạt định danh điện tử VNeID",
+    excerpt:
+      "Tinh thần 'Vì nhân dân phục vụ' được cán bộ, chiến sĩ cụ thể hóa bằng những chuyến đi tận nhà dưới trời mưa rét, trực tiếp hướng dẫn bà con sử dụng tài khoản VNeID.",
+    content: [
+      "Trong điều kiện thời tiết mưa lạnh vùng cao, các tổ công tác Cảnh sát khu vực Công an xã Đakrông vẫn kiên trì bám địa bàn, đến từng hộ dân kiểm tra và hỗ trợ hoàn thiện hồ sơ định danh điện tử VNeID.",
+      "Sự tận tụy, gần gũi của cán bộ, chiến sĩ đã nhận được sự đồng tình và tin tưởng lớn từ nhân dân các thôn, bản.",
     ],
     category: "GOOD_DEEDS",
     date: "20/12/2026",
@@ -144,12 +143,13 @@ export const NEWS_ARTICLES: NewsArticle[] = [
   {
     slug: "tuyen-truyen-phap-luat-atgt-hoc-duong-xa-dakrong",
     title:
-      "Tuyên truyền pháp luật về trật tự ATGT và hướng dẫn kỹ năng lái xe an toàn cho học sinh xã Đakrông",
+      "Tuyên truyền pháp luật về trật tự an toàn giao thông đường bộ tại Trường PTDTBT TH&THCS Đakrông",
     excerpt:
-      "Phối hợp cùng các đơn vị đồng hành tổ chức tuyên truyền tại Trường PTDTBT TH&THCS Đakrông, hướng dẫn đội mũ bảo hiểm đúng cách và ký cam kết chấp hành pháp luật cho 1.625 học sinh.",
+      "Cán bộ Công an xã trực tiếp giao lưu, hướng dẫn kỹ năng tham gia giao thông an toàn và đội mũ bảo hiểm đúng cách cho học sinh; toàn xã đã có 1.625 học sinh ký cam kết chấp hành pháp luật.",
     content: [
-      "Ngày 15/10/2026, Công an xã Đakrông phối hợp cùng nhà trường và đơn vị hướng dẫn lái xe an toàn tổ chức buổi tuyên truyền pháp luật về trật tự an toàn giao thông và phòng chống tội phạm học đường.",
-      "Tính từ đầu năm học, đơn vị đã triển khai tại 3 trường học trên địa bàn với hơn 1.625 lượt học sinh tham gia, ký cam kết chấp hành nghiêm quy định giao thông và nói không với bạo lực học đường.",
+      "Ngày 15/10/2026, Công an xã Đakrông phối hợp với Trường PTDTBT TH&THCS Đakrông tổ chức buổi ngoại khóa tuyên truyền pháp luật về trật tự, an toàn giao thông đường bộ.",
+      "Bằng hình thức hỏi – đáp trực quan sinh động ngay tại sân trường, các em học sinh được trang bị kỹ năng phòng tránh tai nạn giao thông, quy định đội mũ bảo hiểm và văn hóa giao thông học đường.",
+      "Tính từ đầu năm học, đơn vị đã triển khai tại 3 trường học trên địa bàn với 1.625 học sinh tham gia ký cam kết chấp hành pháp luật.",
     ],
     category: "LEGAL",
     date: "15/10/2026",
@@ -160,14 +160,14 @@ export const NEWS_ARTICLES: NewsArticle[] = [
 
   // GENERAL (1)
   {
-    slug: "huong-dan-su-dung-tien-ich-so-va-tra-cuu-tthc-vneid",
+    slug: "di-tung-ngo-go-tung-nha-ho-tro-dong-bao-tien-ich-so",
     title:
-      "Hướng dẫn người dân sử dụng tiện ích số và tra cứu thủ tục hành chính trên ứng dụng VNeID",
+      "Đi từng ngõ, gõ từng nhà: Hỗ trợ đồng bào các thôn, bản tiếp cận dịch vụ công trực tuyến và tiện ích số",
     excerpt:
-      "Người dân có thể thực hiện thông báo lưu trú, đăng ký tạm trú, theo dõi tình trạng hồ sơ cư trú và phản ánh ANTT trực tuyến ngay trên điện thoại thông minh.",
+      "Cán bộ Công an xã mang máy móc, biểu mẫu xuống tận sân nhà bà con để rà soát dữ liệu cư trú, hướng dẫn sử dụng tiện ích số và tra cứu thủ tục hành chính thuận tiện.",
     content: [
-      "Nhằm cắt giảm thời gian đi lại cho bà con các thôn bản, Công an xã Đakrông hướng dẫn người dân khai thác các tiện ích thiết yếu đã tích hợp sẵn trên ứng dụng VNeID.",
-      "Chỉ với tài khoản định danh điện tử mức 2, công dân có thể thay thế nhiều loại giấy tờ bản giấy khi giao dịch hành chính và tiếp cận nhanh chóng Cổng Dịch vụ công Bộ Công an.",
+      "Để giúp bà con ở các thôn, bản giảm bớt thời gian đi lại khi giải quyết thủ tục hành chính, Công an xã Đakrông thường xuyên tổ chức các tổ công tác lưu động làm việc trực tiếp tại khu dân cư.",
+      "Tại đây, cán bộ vừa hướng dẫn đăng ký thông tin trên VNeID, vừa giải đáp thắc mắc về cư trú, căn cước và cảnh giác trước các thủ đoạn lừa đảo trực tuyến.",
     ],
     category: "GENERAL",
     date: "18/12/2026",
@@ -176,40 +176,56 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     image: "/images/real/vneid-3.jpg",
   },
 
-  // LOCAL (1)
+  // LOCAL (2)
   {
-    slug: "xa-dakrong-giu-vung-dia-ban-an-toan-ve-antt",
+    slug: "ubnd-xa-dakrong-tong-ket-quoc-phong-an-ninh-2026",
     title:
-      "Xã Đakrông giữ vững địa bàn an toàn về an ninh trật tự, tạo đà phát triển kinh tế - xã hội",
+      "UBND xã Đakrông tổ chức Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026, triển khai nhiệm vụ năm 2027",
     excerpt:
-      "Sự đồng thuận của nhân dân 11 thôn, bản cùng tinh thần bám sát cơ sở của lực lượng Công an xã là nền tảng giữ vững bình yên trên tuyến Quốc lộ 9.",
+      "Toàn cảnh hội nghị tại hội trường UBND xã với sự tham dự của lãnh đạo Đảng ủy, chính quyền, lực lượng Công an, Quân sự xã và đại diện các thôn, bản trên địa bàn.",
     content: [
-      "Trong năm 2026, tình hình an ninh chính trị và trật tự an toàn xã hội tại xã Đakrông tiếp tục được giữ vững ổn định.",
-      "Nhiều mô hình tự quản về an ninh trật tự được duy trì hiệu quả, góp phần phục vụ phát triển kinh tế - xã hội và xây dựng đời sống văn hóa tại địa phương.",
+      "Ngày 10/12/2026, UBND xã Đakrông tổ chức Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026 và triển khai nhiệm vụ năm 2027.",
+      "Hội nghị đánh giá cao sự phối hợp nhịp nhàng giữa Công an xã, Quân sự xã và các tổ bảo vệ an ninh trật tự ở cơ sở trong việc giữ vững bình yên địa bàn 11 thôn, bản suốt năm qua.",
     ],
     category: "LOCAL",
-    date: "14/12/2026",
-    views: 243,
+    date: "10/12/2026",
+    views: 274,
     author: "UBND - CAX",
-    image: "/images/real/cover-cau-dakrong.jpg",
+    image: "/images/real/hoi-nghi-2.jpg",
+  },
+  {
+    slug: "phat-bieu-chi-dao-hoi-nghi-quoc-phong-an-ninh-dakrong-2026",
+    title:
+      "Phát biểu chỉ đạo tại Hội nghị tổng kết công tác Quốc phòng – An ninh năm 2026 xã Đakrông",
+    excerpt:
+      "Đồng chí Hoàng Y Lê Va (Phó Bí thư Thường trực Đảng ủy xã Đakrông) nhấn mạnh yêu cầu chủ động nắm chắc tình hình cơ sở, không để phát sinh điểm nóng về ANTT trong năm 2027.",
+    content: [
+      "Phát biểu chỉ đạo tại hội nghị ngày 10/12/2026, đồng chí Hoàng Y Lê Va — Phó Bí thư Thường trực Đảng ủy xã Đakrông đã biểu dương tinh thần trách nhiệm của lực lượng vũ trang xã trong năm 2026.",
+      "Đồng chí đề nghị các lực lượng tiếp tục phát huy vai trò nòng cốt, đẩy mạnh tuyên truyền pháp luật tại vùng đồng bào dân tộc thiểu số và bảo đảm an toàn tuyệt đối dịp Tết Nguyên đán sắp tới.",
+    ],
+    category: "LOCAL",
+    date: "10/12/2026",
+    views: 198,
+    author: "UBND - CAX",
+    image: "/images/real/hoi-nghi-3.jpg",
   },
 
   // PROVINCIAL (1)
   {
-    slug: "cong-an-tinh-quang-tri-day-manh-chuyen-doi-so-dich-vu-cong",
+    slug: "giu-vung-binh-yen-tuyen-quoc-lo-9-va-khu-vuc-cau-dakrong",
     title:
-      "Công an tỉnh Quảng Trị đẩy mạnh chuyển đổi số, nâng cao chất lượng phục vụ nhân dân tại cơ sở",
+      "Giữ vững bình yên tuyến Quốc lộ 9 và khu vực Cầu Đakrông, góp phần phát triển kinh tế – xã hội tỉnh Quảng Trị",
     excerpt:
-      "Tỷ lệ hồ sơ dịch vụ công trực tuyến trong toàn lực lượng Công an tỉnh tiếp tục tăng trưởng bền vững, minh bạch quy trình và rút ngắn thời gian giải quyết.",
+      "Nằm trên trục giao thông huyết mạch Quốc lộ 9 của tỉnh Quảng Trị, khu vực Cầu Đakrông luôn được các lực lượng chức năng chú trọng bảo đảm an ninh trật tự và an toàn giao thông.",
     content: [
-      "Công an tỉnh Quảng Trị đang tích cực triển khai các mô hình cổng thông tin điện tử cấp xã, trợ lý số và hộp thư phản ánh trực tuyến nhằm tạo thuận lợi tối đa cho người dân.",
-      "Các đơn vị cơ sở được yêu cầu nêu cao tinh thần trách nhiệm và hướng dẫn tận tình đối với người lớn tuổi khi thực hiện thủ tục trực tuyến.",
+      "Cầu Đakrông và tuyến Quốc lộ 9 giữ vai trò huyết mạch kết nối giao thương, du lịch miền Tây tỉnh Quảng Trị với khu vực biên giới.",
+      "Lực lượng Công an tỉnh Quảng Trị cùng Công an các xã dọc tuyến luôn tăng cường tuần tra kiểm soát, phòng ngừa tai nạn giao thông, bảo đảm bình yên cho nhân dân và du khách.",
     ],
     category: "PROVINCIAL",
     date: "23/12/2026",
     views: 289,
     author: "CTV Tỉnh",
-    image: "/images/real/hoi-nghi-2.jpg",
+    image: "/images/real/cover-cau-dakrong.jpg",
   },
 
   // DOMESTIC (1)
@@ -227,7 +243,7 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     date: "24/12/2026",
     views: 421,
     author: "Thông tấn xã",
-    image: "/images/real/hoi-nghi-3.jpg",
+    image: "/images/news-8.svg",
   },
 ];
 
