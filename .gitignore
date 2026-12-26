@@ -30,6 +30,9 @@ yarn-error.log*
 # local fallback database
 /.data/
 
+# private internal admin QR codes (do not commit to public repo)
+/qr-noi-bo/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

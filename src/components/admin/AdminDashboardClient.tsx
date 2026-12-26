@@ -6,6 +6,7 @@ import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import {
   Database,
+  Download,
   ExternalLink,
   FileText,
   LayoutDashboard,
@@ -13,6 +14,7 @@ import {
   Mail,
   Menu,
   Newspaper,
+  QrCode,
   Scale,
   Settings,
   ShieldCheck,
@@ -20,6 +22,7 @@ import {
   Users,
   X,
 } from "lucide-react";
+import QRCode from "qrcode";
 import { toast } from "sonner";
 import { AdminNewsManager } from "./AdminNewsManager";
 import { AdminAnttManager } from "./AdminAnttManager";
@@ -73,6 +76,20 @@ export function AdminDashboardClient() {
   const [tab, setTab] = useState<TabKey>("overview");
   const [sidebarOpen, setSidebarOpen] = useState(false);
   const [overview, setOverview] = useState<OverviewData | null>(null);
+  const [adminQrDataUrl, setAdminQrDataUrl] = useState<string>("");
+  const [adminLoginUrl, setAdminLoginUrl] = useState<string>("");
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    const url = `${window.location.origin}/admin/login`;
+    setAdminLoginUrl(url);
+    void QRCode.toDataURL(url, {
+      errorCorrectionLevel: "H",
+      width: 480,
+      margin: 2,
+      color: { dark: "#1e293b", light: "#ffffff" },
+    }).then(setAdminQrDataUrl);
+  }, []);
 
   const fetchOverview = async () => {
     try {
@@ -332,6 +349,42 @@ export function AdminDashboardClient() {
                   <li>• Tắt header X-Powered-By ẩn công nghệ máy chủ</li>
                 </ul>
               </div>
+
+              {/* Private Admin Login QR Card (only visible after authentication) */}
+              {adminQrDataUrl && (
+                <div className="flex flex-col items-start gap-5 rounded-2xl border border-[#cbd5e1] bg-white p-5 shadow-sm sm:flex-row sm:items-center">
+                  <div className="shrink-0 rounded-2xl border-2 border-[#1e293b] bg-white p-2 shadow-sm">
+                    <img
+                      src={adminQrDataUrl}
+                      alt="Mã QR đăng nhập quản trị nội bộ"
+                      className="h-36 w-36 object-contain"
+                    />
+                  </div>
+                  <div className="space-y-2">
+                    <div className="inline-flex items-center gap-1.5 rounded-full bg-[#f1f5f9] px-3 py-1 text-xs font-bold uppercase text-[#1e293b]">
+                      <QrCode className="h-3.5 w-3.5" />
+                      Mã QR đăng nhập quản trị (Nội bộ)
+                    </div>
+                    <h3 className="text-base font-extrabold text-[#111827]">
+                      Quét nhanh bằng điện thoại để đăng bài mọi lúc
+                    </h3>
+                    <p className="text-xs leading-relaxed text-[#4b5563]">
+                      Đường dẫn: <code className="rounded bg-[#f3f4f6] px-1.5 py-0.5 text-[#1e293b]">{adminLoginUrl}</code>
+                      <br />
+                      <strong>Lưu ý bảo mật:</strong> Không lưu mật khẩu trong mã QR và{" "}
+                      <strong>không chia sẻ công khai</strong> mã này cho người dân.
+                    </p>
+                    <a
+                      href={adminQrDataUrl}
+                      download="QR-Dang-Nhap-Quan-Tri-Noi-Bo.png"
+                      className="inline-flex items-center gap-1.5 rounded-xl bg-[#1e293b] px-4 py-2 text-xs font-bold text-white transition hover:bg-[#0f172a]"
+                    >
+                      <Download className="h-3.5 w-3.5" />
+                      Tải mã QR quản trị (.png)
+                    </a>
+                  </div>
+                </div>
+              )}
             </div>
           )}
 
