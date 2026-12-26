@@ -73,6 +73,11 @@ export function ContestsClient({ contests }: { contests: ContestItem[] }) {
                 >
                   {contest.status}
                 </span>
+                {contest.imageSource && (
+                  <span className="absolute bottom-1.5 right-2 rounded bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white/95">
+                    Nguồn: {contest.imageSource}
+                  </span>
+                )}
               </div>
 
               <div className="flex flex-1 flex-col justify-between p-5">

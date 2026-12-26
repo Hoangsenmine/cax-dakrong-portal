@@ -29,7 +29,9 @@ const EMPTY_FORM = {
   category: "ACTIVITIES" as NewsCategoryKey,
   author: "Ban Biên tập",
   date: "",
-  image: "/images/news-1.svg",
+  image: "/images/real/vneid-1.jpg",
+  imageSource: "Fanpage Công an xã Đakrông",
+  sourceUrl: "",
   excerpt: "",
   contentText: "",
   featured: false,
@@ -106,7 +108,7 @@ export function AdminNewsManager({ gallery, onDataChange }: AdminNewsManagerProp
     setForm({
       ...EMPTY_FORM,
       date: today,
-      image: gallery[0] || "/images/news-1.svg",
+      image: gallery[0] || "/images/real/vneid-1.jpg",
     });
     setModalOpen(true);
   };
@@ -119,6 +121,8 @@ export function AdminNewsManager({ gallery, onDataChange }: AdminNewsManagerProp
       author: article.author,
       date: article.date,
       image: article.image,
+      imageSource: article.imageSource || "",
+      sourceUrl: article.sourceUrl || "",
       excerpt: article.excerpt,
       contentText: article.content.join("\n\n"),
       featured: Boolean(article.featured),
@@ -157,6 +161,8 @@ export function AdminNewsManager({ gallery, onDataChange }: AdminNewsManagerProp
           author: form.author,
           date: form.date,
           image: form.image,
+          imageSource: form.imageSource,
+          sourceUrl: form.sourceUrl,
           excerpt: form.excerpt,
           content: form.contentText
             .split(/\n+/)
@@ -429,13 +435,29 @@ export function AdminNewsManager({ gallery, onDataChange }: AdminNewsManagerProp
                     className="h-24 w-40 shrink-0 rounded-lg border border-[#e5e7eb] bg-white object-cover"
                   />
                   <div className="flex-1 space-y-2">
+                  <input
+                    type="text"
+                    value={form.image}
+                    onChange={(e) => setForm((p) => ({ ...p, image: e.target.value }))}
+                    placeholder="Hoặc dán URL ảnh..."
+                    className="w-full rounded-lg border border-[#d1d5db] bg-white px-3 py-2 text-xs outline-none focus:border-[#991b1b]"
+                  />
+                  <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                     <input
                       type="text"
-                      value={form.image}
-                      onChange={(e) => setForm((p) => ({ ...p, image: e.target.value }))}
-                      placeholder="Hoặc dán URL ảnh..."
-                      className="w-full rounded-lg border border-[#d1d5db] bg-white px-3 py-2 text-xs outline-none focus:border-[#991b1b]"
+                      value={form.imageSource}
+                      onChange={(e) => setForm((p) => ({ ...p, imageSource: e.target.value }))}
+                      placeholder="Nguồn ảnh (VD: Công an xã Đakrông)"
+                      className="w-full rounded-lg border border-[#d1d5db] bg-white px-3 py-1.5 text-xs outline-none focus:border-[#991b1b]"
                     />
+                    <input
+                      type="text"
+                      value={form.sourceUrl}
+                      onChange={(e) => setForm((p) => ({ ...p, sourceUrl: e.target.value }))}
+                      placeholder="Link bài gốc (tùy chọn)"
+                      className="w-full rounded-lg border border-[#d1d5db] bg-white px-3 py-1.5 text-xs outline-none focus:border-[#991b1b]"
+                    />
+                  </div>
                     {gallery.length > 0 && (
                       <div className="flex gap-1.5 overflow-x-auto pb-1">
                         {gallery.slice(0, 8).map((src) => (

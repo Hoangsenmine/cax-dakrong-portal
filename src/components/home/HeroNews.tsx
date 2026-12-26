@@ -34,6 +34,11 @@ export function HeroNews({ articles }: HeroNewsProps) {
               className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.02]"
               priority
             />
+            {activeArticle.imageSource && (
+              <span className="absolute bottom-2 right-2.5 rounded-md bg-black/60 px-2.5 py-0.5 text-[11px] font-medium text-white/95 backdrop-blur-[1px]">
+                Nguồn ảnh: {activeArticle.imageSource}
+              </span>
+            )}
           </Link>
 
           <div className="flex flex-1 flex-col justify-between p-4 sm:p-5">

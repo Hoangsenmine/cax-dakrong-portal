@@ -119,6 +119,11 @@ export function NewsListClient({ articles }: { articles: NewsArticle[] }) {
                 <span className="absolute left-3 top-3 rounded-full bg-[#991b1b] px-2.5 py-0.5 text-[11px] font-bold text-white shadow">
                   {NEWS_CATEGORY_MAP[article.category].shortLabel}
                 </span>
+                {article.imageSource && (
+                  <span className="absolute bottom-1.5 right-2 rounded bg-black/60 px-2 py-0.5 text-[10px] font-medium text-white/95">
+                    Nguồn: {article.imageSource}
+                  </span>
+                )}
               </Link>
               <div className="flex flex-1 flex-col justify-between p-4">
                 <div>

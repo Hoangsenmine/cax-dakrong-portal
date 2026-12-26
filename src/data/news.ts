@@ -24,6 +24,8 @@ export interface NewsArticle {
   views: number;
   author: string;
   image: string;
+  imageSource?: string;
+  sourceUrl?: string;
   featured?: boolean;
 }
 
@@ -44,10 +46,14 @@ export const NEWS_CATEGORY_MAP: Record<NewsCategoryKey, NewsCategory> =
     return acc;
   }, {} as Record<NewsCategoryKey, NewsCategory>);
 
+const SRC_FB_DAKRONG = "Fanpage Công an xã Đakrông";
+const URL_FB_DAKRONG = "https://www.facebook.com/caxdakrong.quangtri";
+const SRC_CAT_QT = "Cổng TTĐT Công an tỉnh Quảng Trị (congan.quangtri.gov.vn)";
+const SRC_BCA = "Cổng TTĐT Bộ Công an (bocongan.gov.vn)";
+
 /**
- * 11 bài viết được đối chiếu chính xác giữa nội dung, chuyên mục và từng bức ảnh thực tế
- * từ Fanpage Công an xã Đakrông (https://www.facebook.com/caxdakrong.quangtri).
- * Admin có thể đăng thêm bài mới trực tiếp tại /admin.
+ * Toàn bộ bài viết sử dụng 100% ảnh chụp thực tế (KHÔNG dùng ảnh AI),
+ * ghi rõ nguồn ảnh và đường dẫn nguồn bài viết gốc.
  */
 export const NEWS_ARTICLES: NewsArticle[] = [
   // ACTIVITIES (2)
@@ -67,6 +73,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 542,
     author: "Công an xã Đakrông",
     image: "/images/real/vneid-1.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: "https://congan.quangtri.gov.vn/cong-an-xa-dakrong-kich-hoat-thanh-cong-1-825-tai-khoan-an-sinh-xa-hoi-tren-ung-dung-vneid/",
     featured: true,
   },
   {
@@ -85,6 +93,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 386,
     author: "Công an xã Đakrông",
     image: "/images/real/hoi-nghi-1.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
 
   // SECURITY (1)
@@ -103,6 +113,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 294,
     author: "Tổ Tổng hợp",
     image: "/images/real/bao-ve-antt.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
 
   // GOOD_DEEDS (2)
@@ -121,6 +133,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 318,
     author: "Ban Biên tập",
     image: "/images/real/khen-thuong.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
   {
     slug: "bat-chap-mua-gio-can-bo-ho-tro-nguoi-dan-vneid",
@@ -137,6 +151,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 311,
     author: "Tổ CSKV",
     image: "/images/real/vneid-2.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
 
   // LEGAL (1)
@@ -156,6 +172,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 387,
     author: "Tổ CSKV",
     image: "/images/real/tuyen-truyen-atgt.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
 
   // GENERAL (1)
@@ -174,6 +192,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 215,
     author: "Ban Biên tập",
     image: "/images/real/vneid-3.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
 
   // LOCAL (2)
@@ -192,6 +212,8 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 274,
     author: "UBND - CAX",
     image: "/images/real/hoi-nghi-2.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
   {
     slug: "phat-bieu-chi-dao-hoi-nghi-quoc-phong-an-ninh-dakrong-2026",
@@ -208,9 +230,11 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 198,
     author: "UBND - CAX",
     image: "/images/real/hoi-nghi-3.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
   },
 
-  // PROVINCIAL (1)
+  // PROVINCIAL (3)
   {
     slug: "giu-vung-binh-yen-tuyen-quoc-lo-9-va-khu-vuc-cau-dakrong",
     title:
@@ -226,24 +250,86 @@ export const NEWS_ARTICLES: NewsArticle[] = [
     views: 289,
     author: "CTV Tỉnh",
     image: "/images/real/cover-cau-dakrong.jpg",
+    imageSource: SRC_FB_DAKRONG,
+    sourceUrl: URL_FB_DAKRONG,
+  },
+  {
+    slug: "cong-an-tinh-quang-tri-kiem-tra-truong-van-hoa-cand-x",
+    title:
+      "Công an tỉnh Quảng Trị kiểm tra tiến độ hoàn thiện Trường Văn hóa Công an nhân dân X",
+    excerpt:
+      "Chiều 24/12/2026, Đại tá Nguyễn Tiến Hoàng Anh — Phó Giám đốc Công an tỉnh Quảng Trị cùng đoàn công tác đã trực tiếp kiểm tra tiến độ hoàn thiện cơ sở vật chất Trường Văn hóa CAND X.",
+    content: [
+      "Chiều ngày 24/12/2026, Đại tá Nguyễn Tiến Hoàng Anh, Phó Giám đốc Công an tỉnh Quảng Trị cùng đoàn công tác đã trực tiếp kiểm tra tiến độ thi công, hoàn thiện cơ sở vật chất Trường Văn hóa Công an nhân dân X (đường Điện Biên Phủ, phường Nam Đông Hà).",
+      "Lãnh đạo Công an tỉnh yêu cầu các đơn vị thi công bảo đảm chất lượng công trình, an toàn lao động và hoàn thành đúng tiến độ đề ra.",
+    ],
+    category: "PROVINCIAL",
+    date: "24/12/2026",
+    views: 263,
+    author: "Công an tỉnh Quảng Trị",
+    image: "/images/real/qt-truong-van-hoa-cand.jpg",
+    imageSource: SRC_CAT_QT,
+    sourceUrl:
+      "https://congan.quangtri.gov.vn/cong-an-tinh-kiem-tra-tien-do-hoan-thien-truong-van-hoa-cong-an-nhan-dan-x/",
+  },
+  {
+    slug: "bo-trach-huan-luyen-nghiep-vu-pccc-cnch-luc-luong-dan-phong",
+    title:
+      "Tỉnh Quảng Trị tổ chức huấn luyện nghiệp vụ PCCC và CNCH cho gần 300 học viên lực lượng Dân phòng",
+    excerpt:
+      "Công an cơ sở phối hợp Phòng Cảnh sát PCCC và CNCH – Công an tỉnh Quảng Trị tập huấn kỹ năng chữa cháy và cứu nạn cứu hộ cho các thôn và cơ sở trên địa bàn.",
+    content: [
+      "Ngày 25/12/2026, lực lượng Công an xã phối hợp với Phòng Cảnh sát PCCC và CNCH – Công an tỉnh Quảng Trị tổ chức huấn luyện nghiệp vụ cho gần 300 học viên thuộc lực lượng Dân phòng tại 17 thôn và Đội PCCC cơ sở.",
+      "Chương trình trang bị kiến thức thực tiễn xử lý tình huống cháy nổ ban đầu theo phương châm 'bốn tại chỗ'.",
+    ],
+    category: "PROVINCIAL",
+    date: "25/12/2026",
+    views: 204,
+    author: "Công an tỉnh Quảng Trị",
+    image: "/images/real/qt-pccc-bo-trach.jpg",
+    imageSource: SRC_CAT_QT,
+    sourceUrl:
+      "https://congan.quangtri.gov.vn/bo-trach-to-chuc-huan-luyen-nghiep-vu-phong-chay-chua-chay-va-cuu-nan-cuu-ho-co-luc-luong-dan-phong/",
   },
 
-  // DOMESTIC (1)
+  // DOMESTIC (2)
   {
-    slug: "bo-cong-an-trien-khai-dot-cao-diem-bao-dam-antt-tet-2027",
+    slug: "bao-dam-trat-tu-atgt-dip-nghi-tet-va-le-hoi-dau-xuan-2027",
     title:
-      "Bộ Công an triển khai đợt cao điểm bảo đảm an ninh, trật tự trên phạm vi toàn quốc dịp Tết 2027",
+      "Bảo đảm trật tự, an toàn giao thông dịp nghỉ Tết và các lễ hội đầu xuân năm 2027",
     excerpt:
-      "Tập trung đấu tranh quyết liệt với tội phạm hình sự, ma túy, công nghệ cao và bảo đảm tuyệt đối an toàn cho nhân dân vui xuân, đón Tết.",
+      "Thực hiện Công điện số 79/CĐ-TTg của Thủ tướng Chính phủ, lực lượng Cảnh sát giao thông trên toàn quốc đồng loạt ra quân tuần tra, kiểm soát bảo đảm ATGT dịp Tết 2027.",
     content: [
-      "Bộ Công an đã phát động đợt cao điểm tấn công, trấn áp tội phạm trên toàn quốc với tinh thần chủ động, phòng ngừa từ sớm, từ xa.",
-      "Công an các địa phương đồng loạt ra quân tăng cường tuần tra vũ trang, giữ vững trật tự an toàn giao thông và phòng chống cháy nổ.",
+      "Phó Thủ tướng Thường trực Chính phủ đã ký Công điện số 79/CĐ-TTg ngày 15/12/2026 về bảo đảm trật tự, an toàn giao thông dịp nghỉ Tết Dương lịch, Tết Nguyên đán Đinh Mùi và các lễ hội đầu xuân năm 2027.",
+      "Bộ Công an chỉ đạo lực lượng Công an các địa phương tăng cường tuần tra khép kín, xử lý nghiêm vi phạm nồng độ cồn, tốc độ và chở quá số người quy định.",
     ],
     category: "DOMESTIC",
-    date: "24/12/2026",
-    views: 421,
-    author: "Thông tấn xã",
-    image: "/images/news-8.svg",
+    date: "18/12/2026",
+    views: 492,
+    author: "Bộ Công an",
+    image: "/images/real/bca-atgt-tet-2027.jpg",
+    imageSource: SRC_BCA,
+    sourceUrl:
+      "https://bocongan.gov.vn/bai-viet/bao-dam-trat-tu-an-toan-giao-thong-dip-nghi-tet-va-cac-le-hoi-dau-xuan-nam-2027-1797570306",
+  },
+  {
+    slug: "cuc-truyen-thong-cand-tong-ket-cong-tac-nam-2026",
+    title:
+      "Cục Truyền thông CAND tổng kết công tác năm 2026, triển khai chương trình công tác năm 2027",
+    excerpt:
+      "Sáng 25/12/2026, tại Hà Nội, Thượng tướng Lê Quốc Hùng — Thứ trưởng Bộ Công an dự và chỉ đạo Hội nghị tổng kết công tác năm 2026 của Cục Truyền thông Công an nhân dân.",
+    content: [
+      "Sáng 25/12/2026, tại Hà Nội, Thượng tướng Lê Quốc Hùng, Ủy viên Trung ương Đảng, Thứ trưởng Bộ Công an đã dự và chỉ đạo Hội nghị tổng kết công tác năm 2026, triển khai chương trình công tác năm 2027 của Cục Truyền thông CAND.",
+      "Hội nghị nhấn mạnh yêu cầu lan tỏa sâu rộng thông tin chính thống, củng cố niềm tin của nhân dân và tạo đồng thuận xã hội trong nhiệm vụ bảo đảm an ninh trật tự.",
+    ],
+    category: "DOMESTIC",
+    date: "25/12/2026",
+    views: 354,
+    author: "Bộ Công an",
+    image: "/images/real/bca-truyen-thong-cand.jpg",
+    imageSource: SRC_BCA,
+    sourceUrl:
+      "https://bocongan.gov.vn/bai-viet/chuyen-trong-tam-tu-quan-ly-thong-tin-sang-dan-dat-nhan-thuc-xa-hoi-cung-co-niem-tin-cua-nhan-dan-tao-dong-thuan-xa-hoi-1798173548",
   },
 ];
 

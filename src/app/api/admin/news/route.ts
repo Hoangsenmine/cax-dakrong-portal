@@ -53,6 +53,8 @@ export async function POST(request: NextRequest) {
       views: typeof body.views === "number" ? body.views : 1,
       author: (body.author || "Ban Biên tập").trim(),
       image: sanitizeSafeUrl(body.image, "/images/real/vneid-1.jpg", true),
+      imageSource: (body.imageSource || "").trim() || undefined,
+      sourceUrl: body.sourceUrl ? sanitizeSafeUrl(body.sourceUrl, "") || undefined : undefined,
       featured: Boolean(body.featured),
     };
 
@@ -101,6 +103,16 @@ export async function PUT(request: NextRequest) {
       date: (body.date ?? news[idx].date).trim(),
       author: (body.author ?? news[idx].author).trim(),
       image: sanitizeSafeUrl(body.image ?? news[idx].image, news[idx].image, true),
+      imageSource:
+        body.imageSource !== undefined
+          ? body.imageSource.trim() || undefined
+          : news[idx].imageSource,
+      sourceUrl:
+        body.sourceUrl !== undefined
+          ? body.sourceUrl.trim()
+            ? sanitizeSafeUrl(body.sourceUrl, "") || undefined
+            : undefined
+          : news[idx].sourceUrl,
       featured: body.featured ?? news[idx].featured,
       views: typeof body.views === "number" ? body.views : news[idx].views,
     };

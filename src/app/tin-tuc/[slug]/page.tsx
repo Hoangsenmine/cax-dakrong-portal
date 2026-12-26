@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowLeft, Clock, Eye, User } from "lucide-react";
+import { ArrowLeft, Clock, ExternalLink, Eye, User } from "lucide-react";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { NEWS_CATEGORY_MAP } from "@/data/news";
 import { getNews } from "@/lib/db";
@@ -67,15 +67,35 @@ export default async function NewsDetailPage({
               {article.excerpt}
             </p>
 
-            <div className="my-6 overflow-hidden rounded-2xl border border-[#e5e7eb]">
-              <Image
-                src={article.image}
-                alt={article.title}
-                width={800}
-                height={450}
-                className="w-full object-cover"
-              />
-            </div>
+            <figure className="my-6">
+              <div className="overflow-hidden rounded-2xl border border-[#e5e7eb]">
+                <Image
+                  src={article.image}
+                  alt={article.title}
+                  width={800}
+                  height={450}
+                  className="w-full object-cover"
+                />
+              </div>
+              {(article.imageSource || article.sourceUrl) && (
+                <figcaption className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs italic text-[#6b7280]">
+                  <span>
+                    Nguồn ảnh: <strong className="not-italic text-[#374151]">{article.imageSource || "Chính thống"}</strong>
+                  </span>
+                  {article.sourceUrl && (
+                    <a
+                      href={article.sourceUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="not-italic inline-flex items-center gap-1 font-semibold text-[#991b1b] hover:underline"
+                    >
+                      <span>Xem bài gốc</span>
+                      <ExternalLink className="h-3.5 w-3.5" />
+                    </a>
+                  )}
+                </figcaption>
+              )}
+            </figure>
 
             <div className="space-y-4 text-[15.5px] leading-relaxed text-[#1f2937]">
               {article.content.map((para, idx) => (

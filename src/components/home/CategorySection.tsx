@@ -41,7 +41,7 @@ function CategoryCard({ categoryKey, articles }: CategoryCardProps) {
         >
           <Link
             href={`/tin-tuc/${featured.slug}`}
-            className="block aspect-video w-full overflow-hidden rounded-xl bg-[#f3f4f6]"
+            className="relative block aspect-video w-full overflow-hidden rounded-xl bg-[#f3f4f6]"
           >
             <Image
               src={featured.image}
@@ -50,6 +50,11 @@ function CategoryCard({ categoryKey, articles }: CategoryCardProps) {
               height={450}
               className="h-full w-full object-cover transition-transform duration-300 hover:scale-[1.03]"
             />
+            {featured.imageSource && (
+              <span className="absolute bottom-1.5 right-2 rounded bg-black/60 px-2 py-0.5 text-[10.5px] font-medium text-white/95">
+                Nguồn: {featured.imageSource}
+              </span>
+            )}
           </Link>
           <Link href={`/tin-tuc/${featured.slug}`} className="group mt-3 block">
             <h3 className="line-clamp-2 text-[17px] font-bold leading-snug text-[#111827] transition group-hover:text-[#991b1b]">

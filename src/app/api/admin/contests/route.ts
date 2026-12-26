@@ -22,7 +22,8 @@ export async function POST(request: NextRequest) {
     const newItem: ContestItem = {
       id: slugifyVietnamese(title) || `cuoc-thi-${Date.now()}`,
       title,
-      image: sanitizeSafeUrl(body.image, "/images/contest-1.svg", true),
+      image: sanitizeSafeUrl(body.image, "/images/banners/cuoc-thi-phap-luat.jpg", true),
+      imageSource: (body.imageSource || "").trim() || undefined,
       period: (body.period || "Đang cập nhật").trim(),
       status: body.status || "Đang diễn ra",
       organizer: (body.organizer || "Công an xã Đakrông").trim(),
