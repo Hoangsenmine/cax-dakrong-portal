@@ -42,3 +42,28 @@
 .custom-scroll::-webkit-scrollbar-thumb:hover {
   background: #9ca3af;
 }
+
+/* Print stylesheet for A4 QR Poster (/ma-qr) */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .qr-print-poster {
+    border: 2px solid #991b1b !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

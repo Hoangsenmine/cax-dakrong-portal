@@ -1,6 +1,7 @@
 import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { getContests, saveContests, slugifyVietnamese } from "@/lib/db";
+import { sanitizeSafeUrl } from "@/lib/security";
 import type { ContestItem } from "@/data/contests";
 
 export const dynamic = "force-dynamic";
@@ -21,7 +22,7 @@ export async function POST(request: NextRequest) {
     const newItem: ContestItem = {
       id: slugifyVietnamese(title) || `cuoc-thi-${Date.now()}`,
       title,
-      image: (body.image || "/images/contest-1.svg").trim(),
+      image: sanitizeSafeUrl(body.image, "/images/contest-1.svg", true),
       period: (body.period || "Đang cập nhật").trim(),
       status: body.status || "Đang diễn ra",
       organizer: (body.organizer || "Công an xã Đakrông").trim(),
@@ -30,7 +31,7 @@ export async function POST(request: NextRequest) {
         Array.isArray(body.rules) && body.rules.length > 0
           ? body.rules
           : ["Đối tượng dự thi: Toàn thể công dân trên địa bàn."],
-      joinUrl: (body.joinUrl || "https://dichvucong.gov.vn").trim(),
+      joinUrl: sanitizeSafeUrl(body.joinUrl, "https://dichvucong.gov.vn"),
     };
     const next = [newItem, ...items];
     await saveContests(next);

@@ -56,7 +56,7 @@ export const SITE_CONFIG = {
   dvcQuocGiaUrl: "https://dichvucong.gov.vn",
   dvcBoCongAnUrl: "https://dichvucong.bocongan.gov.vn",
 
-  /** Đường dẫn logo & họa tiết */
-  logoPath: "/images/emblem.svg",
+  /** Đường dẫn logo & họa tiết (Công an hiệu chính thức nền trong suốt) */
+  logoPath: "/images/real/logo-cand.png",
   dongsonPatternPath: "/images/dongson-pattern.svg",
 } as const;

@@ -1,6 +1,7 @@
 import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { getProcedures, saveProcedures, slugifyVietnamese } from "@/lib/db";
+import { sanitizeSafeUrl } from "@/lib/security";
 import { PROCEDURE_DOMAINS, type ProcedureItem } from "@/data/procedures";
 
 export const dynamic = "force-dynamic";
@@ -32,7 +33,7 @@ export async function POST(request: NextRequest) {
       duration: (body.duration || "05 ngày làm việc").trim(),
       fee: (body.fee || "Theo quy định hiện hành").trim(),
       agency: (body.agency || "Công an xã Đakrông").trim(),
-      onlineUrl: (body.onlineUrl || "https://dichvucong.bocongan.gov.vn").trim(),
+      onlineUrl: sanitizeSafeUrl(body.onlineUrl, "https://dichvucong.bocongan.gov.vn"),
       summary: (body.summary || title).trim(),
       steps:
         Array.isArray(body.steps) && body.steps.length > 0
@@ -67,6 +68,7 @@ export async function PUT(request: NextRequest) {
       ...body,
       domain,
       domainLabel: domainObj?.label ?? items[idx].domainLabel,
+      onlineUrl: sanitizeSafeUrl(body.onlineUrl ?? items[idx].onlineUrl, items[idx].onlineUrl),
     };
     await saveProcedures(items);
     revalidatePath("/thu-tuc-hanh-chinh");

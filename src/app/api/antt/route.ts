@@ -1,6 +1,7 @@
 import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { getAnttReports, saveAnttReports } from "@/lib/db";
+import { checkRateLimit, getClientIp } from "@/lib/security";
 import {
   ANTT_CATEGORIES,
   generateTrackingCode,
@@ -12,8 +13,8 @@ export const dynamic = "force-dynamic";
 
 export async function GET(request: NextRequest) {
   const code = (request.nextUrl.searchParams.get("code") || "").trim().toUpperCase();
-  if (!code || code.length !== 6) {
-    return NextResponse.json({ error: "Mã tra cứu phải gồm đúng 6 ký tự." }, { status: 400 });
+  if (!code || code.length !== 6 || !/^[A-Z0-9]{6}$/.test(code)) {
+    return NextResponse.json({ error: "Mã tra cứu phải gồm đúng 6 ký tự chữ/số." }, { status: 400 });
   }
   const reports = await getAnttReports();
   const found = reports.find((r) => r.code.toUpperCase() === code);
@@ -24,14 +25,26 @@ export async function GET(request: NextRequest) {
   const publicView: AnttReport = {
     ...found,
     fullName: found.anonymous ? undefined : "Công dân (đã bảo mật)",
-    phone: found.anonymous ? undefined : undefined,
+    phone: undefined,
   };
   return NextResponse.json({ report: publicView });
 }
 
 export async function POST(request: NextRequest) {
   try {
+    const ip = getClientIp(request);
+    const limit = checkRateLimit(`antt_submit:${ip}`, 5, 10 * 60 * 1000);
+    if (!limit.allowed) {
+      return NextResponse.json(
+        {
+          error: `Bạn đã gửi phản ánh quá nhanh. Vui lòng thử lại sau ${limit.retryAfterSec} giây.`,
+        },
+        { status: 429, headers: { "Retry-After": String(limit.retryAfterSec) } }
+      );
+    }
+
     const body = (await request.json()) as {
+      website?: string; // invisible honeypot field
       anonymous?: boolean;
       fullName?: string;
       phone?: string;
@@ -43,10 +56,21 @@ export async function POST(request: NextRequest) {
       locationLabel?: string;
     };
 
+    // Silently reject bots filling hidden honeypot field
+    if (body.website && body.website.trim().length > 0) {
+      return NextResponse.json({ error: "Yêu cầu không hợp lệ." }, { status: 400 });
+    }
+
     const rawContent = (body.rawContent || "").trim();
     if (rawContent.length < 10) {
       return NextResponse.json(
         { error: "Nội dung phản ánh phải tối thiểu 10 ký tự." },
+        { status: 400 }
+      );
+    }
+    if (rawContent.length > 2000) {
+      return NextResponse.json(
+        { error: "Nội dung phản ánh tối đa 2000 ký tự." },
         { status: 400 }
       );
     }
@@ -73,18 +97,20 @@ export async function POST(request: NextRequest) {
       createdAt: formatted,
       updatedAt: formatted,
       anonymous,
-      fullName: anonymous ? undefined : (body.fullName || "").trim(),
-      phone: anonymous ? undefined : (body.phone || "").trim(),
-      address: anonymous ? undefined : (body.address || "").trim(),
+      fullName: anonymous ? undefined : (body.fullName || "").trim().slice(0, 100),
+      phone: anonymous ? undefined : (body.phone || "").trim().slice(0, 30),
+      address: anonymous ? undefined : (body.address || "").trim().slice(0, 200),
       categoryKey: cat.key,
       categoryLabel: cat.label,
       rawContent,
       normalizedContent: normalizeCitizenText(rawContent, cat.label),
       urgent: Boolean(body.urgent),
-      attachments: Array.isArray(body.attachments) ? body.attachments.slice(0, 10) : [],
+      attachments: Array.isArray(body.attachments)
+        ? body.attachments.map((f) => String(f).slice(0, 120)).slice(0, 10)
+        : [],
       locationLabel:
-        (body.locationLabel || "").trim() ||
-        (anonymous ? "Gửi ẩn danh" : (body.address || "").trim() || "Xã Đakrông"),
+        (body.locationLabel || "").trim().slice(0, 180) ||
+        (anonymous ? "Gửi ẩn danh" : (body.address || "").trim().slice(0, 180) || "Xã Đakrông"),
       status: "Đã tiếp nhận",
       timeline: [
         {

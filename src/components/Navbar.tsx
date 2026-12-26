@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { ExternalLink, MoreHorizontal, Search, X } from "lucide-react";
+import { ExternalLink, MoreHorizontal, QrCode, Search, X } from "lucide-react";
 import type { SiteSettings } from "@/lib/db";
 
 export const NAV_ITEMS = [
@@ -48,7 +48,7 @@ export function Navbar({ settings, mobileOpen, onCloseMobileMenu, onOpenSearch }
     <>
       <nav
         aria-label="Điều hướng chính"
-        className="sticky top-0 z-40 hidden border-b border-[#e5e7eb] bg-[#fefce8] shadow-[0_1px_2px_rgba(0,0,0,0.04)] sm:block"
+        className="no-print sticky top-0 z-40 hidden border-b border-[#e5e7eb] bg-[#fefce8] shadow-[0_1px_2px_rgba(0,0,0,0.04)] sm:block"
       >
         <div className="mx-auto flex h-[56px] max-w-[1400px] items-center justify-center gap-1 px-4 lg:gap-1.5 lg:px-6">
           <div className="flex items-center gap-1 overflow-x-auto py-1 lg:gap-1.5">
@@ -84,6 +84,15 @@ export function Navbar({ settings, mobileOpen, onCloseMobileMenu, onOpenSearch }
             </button>
             {moreOpen && (
               <div className="absolute right-0 top-full mt-2 w-60 rounded-xl border border-[#e5e7eb] bg-white p-1.5 shadow-lg">
+                <Link
+                  href="/ma-qr"
+                  onClick={() => setMoreOpen(false)}
+                  className="flex items-center justify-between rounded-lg px-3 py-2.5 text-sm font-semibold text-[#991b1b] transition hover:bg-[#fef2f2]"
+                >
+                  <span>Mã QR truy cập nhanh</span>
+                  <QrCode className="h-4 w-4" />
+                </Link>
+                <div className="my-1 border-t border-[#f3f4f6]" />
                 <a
                   href={settings.dvcQuocGiaUrl}
                   target="_blank"
@@ -166,6 +175,14 @@ export function Navbar({ settings, mobileOpen, onCloseMobileMenu, onOpenSearch }
                 <p className="mb-2 px-3 text-xs font-semibold uppercase tracking-wide text-[#6b7280]">
                   Liên kết ngoài
                 </p>
+                <Link
+                  href="/ma-qr"
+                  onClick={onCloseMobileMenu}
+                  className="flex items-center justify-between rounded-xl px-3.5 py-2.5 text-sm font-semibold text-[#991b1b] hover:bg-[#fef2f2]"
+                >
+                  <span>Mã QR truy cập nhanh</span>
+                  <QrCode className="h-4 w-4" />
+                </Link>
                 <a
                   href={settings.dvcQuocGiaUrl}
                   target="_blank"

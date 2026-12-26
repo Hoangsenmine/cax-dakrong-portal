@@ -51,11 +51,11 @@ function LoginForm() {
         <div className="bg-gradient-to-r from-[#7f1d1d] to-[#991b1b] px-6 py-6 text-center text-white">
           <div className="mx-auto mb-3 flex h-16 w-16 items-center justify-center rounded-full bg-white/10 ring-2 ring-[#fde047]/70">
             <Image
-              src="/images/emblem.svg"
-              alt="Logo Công an xã"
-              width={56}
-              height={56}
-              className="h-14 w-14 object-contain"
+              src="/images/real/logo-cand.png"
+              alt="Công an hiệu"
+              width={58}
+              height={50}
+              className="h-12 w-14 object-contain drop-shadow"
             />
           </div>
           <h1 className="text-lg font-extrabold uppercase tracking-wide text-[#fde047]">

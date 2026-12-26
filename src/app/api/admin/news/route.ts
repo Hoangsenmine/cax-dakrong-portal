@@ -1,6 +1,7 @@
 import { revalidatePath } from "next/cache";
 import { NextRequest, NextResponse } from "next/server";
 import { getNews, saveNews, slugifyVietnamese } from "@/lib/db";
+import { sanitizeSafeUrl } from "@/lib/security";
 import type { NewsArticle } from "@/data/news";
 
 export const dynamic = "force-dynamic";
@@ -51,7 +52,7 @@ export async function POST(request: NextRequest) {
       date: (body.date || defaultDate).trim(),
       views: typeof body.views === "number" ? body.views : 1,
       author: (body.author || "Ban Biên tập").trim(),
-      image: (body.image || "/images/news-1.svg").trim(),
+      image: sanitizeSafeUrl(body.image, "/images/real/vneid-1.jpg", true),
       featured: Boolean(body.featured),
     };
 
@@ -99,7 +100,7 @@ export async function PUT(request: NextRequest) {
       category: body.category ?? news[idx].category,
       date: (body.date ?? news[idx].date).trim(),
       author: (body.author ?? news[idx].author).trim(),
-      image: (body.image ?? news[idx].image).trim(),
+      image: sanitizeSafeUrl(body.image ?? news[idx].image, news[idx].image, true),
       featured: body.featured ?? news[idx].featured,
       views: typeof body.views === "number" ? body.views : news[idx].views,
     };

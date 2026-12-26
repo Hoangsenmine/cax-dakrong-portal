@@ -48,20 +48,20 @@ export function Header({ settings, onOpenMobileMenu, onOpenSearch }: HeaderProps
   }, []);
 
   return (
-    <header className="relative overflow-hidden bg-gradient-to-r from-[#7f1d1d] via-[#991b1b] to-[#7f1d1d] text-white shadow-sm">
+    <header className="no-print relative overflow-hidden border-b-2 border-[#fde047]/70 bg-gradient-to-r from-[#6b1414] via-[#991b1b] to-[#6b1414] text-white shadow-md">
       {/* Subtle Đông Sơn bronze drum pattern */}
       <div className="dongson-overlay pointer-events-none absolute inset-0 opacity-70" />
 
       <div className="relative mx-auto flex h-[84px] max-w-[1400px] items-center justify-between px-4 sm:h-[104px] sm:px-6">
         {/* Left: Emblem + Unit Name */}
         <Link href="/" className="group flex items-center gap-3 sm:gap-4">
-          <div className="relative h-14 w-14 shrink-0 sm:h-[72px] sm:w-[72px]">
+          <div className="relative h-14 w-16 shrink-0 sm:h-[74px] sm:w-[86px]">
             <Image
               src={settings.logoPath}
-              alt={`Logo ${settings.unitName}`}
-              width={72}
-              height={72}
-              className="h-full w-full object-contain drop-shadow-md transition-transform group-hover:scale-105"
+              alt={`Công an hiệu ${settings.unitName}`}
+              width={86}
+              height={74}
+              className="h-full w-full object-contain drop-shadow-[0_4px_10px_rgba(0,0,0,0.4)] transition-transform group-hover:scale-105"
               priority
             />
           </div>

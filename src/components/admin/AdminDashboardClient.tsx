@@ -15,6 +15,7 @@ import {
   Newspaper,
   Scale,
   Settings,
+  ShieldCheck,
   Trophy,
   Users,
   X,
@@ -118,11 +119,11 @@ export function AdminDashboardClient() {
         <div className="flex items-center justify-between border-b border-white/15 px-4 py-4">
           <div className="flex items-center gap-2.5">
             <Image
-              src="/images/emblem.svg"
-              alt="Logo"
-              width={40}
-              height={40}
-              className="h-10 w-10 object-contain"
+              src="/images/real/logo-cand.png"
+              alt="Công an hiệu"
+              width={42}
+              height={36}
+              className="h-9 w-10 object-contain drop-shadow"
             />
             <div className="leading-tight">
               <div className="text-xs font-extrabold uppercase text-[#fde047]">
@@ -315,6 +316,21 @@ export function AdminDashboardClient() {
                     Xem tin báo ẩn danh/khẩn cấp và phản hồi kết quả theo mã 6 ký tự.
                   </p>
                 </button>
+              </div>
+
+              <div className="rounded-2xl border border-[#bbf7d0] bg-[#f0fdf4] p-4 shadow-sm sm:p-5">
+                <div className="flex items-center gap-2 text-sm font-extrabold uppercase text-[#15803d]">
+                  <ShieldCheck className="h-5 w-5" />
+                  <span>Bảo mật hệ thống đang hoạt động</span>
+                </div>
+                <ul className="mt-2.5 grid grid-cols-1 gap-1.5 text-xs text-[#166534] sm:grid-cols-2 sm:text-[13px]">
+                  <li>• Cookie HttpOnly ký HMAC-SHA256 &amp; Cache-Control: no-store</li>
+                  <li>• Chống dò mật khẩu: giới hạn 5 lần thử sai / 15 phút</li>
+                  <li>• Chống giả mạo CSRF &amp; lọc URL độc hại (XSS)</li>
+                  <li>• Security Headers chuẩn: HSTS, CSP, X-Frame-Options: DENY</li>
+                  <li>• Chống spam Hộp thư ANTT (5 tin / 10 phút / IP)</li>
+                  <li>• Tắt header X-Powered-By ẩn công nghệ máy chủ</li>
+                </ul>
               </div>
             </div>
           )}
